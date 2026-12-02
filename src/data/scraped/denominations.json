@@ -2904,6 +2904,51 @@
     "accepts": [],
     "acceptsAll": false
   },
+  "baekseok:61304": {
+    "own": "독립교단",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61305": {
+    "own": "예장 백석",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61306": {
+    "own": null,
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61307": {
+    "own": "예장 백석",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61308": {
+    "own": "예장 백석",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61309": {
+    "own": "예장 합동",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61310": {
+    "own": "예장 합동",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61323": {
+    "own": "예장 백석",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61324": {
+    "own": "예장 합동",
+    "accepts": [],
+    "acceptsAll": false
+  },
   "minitries:167946847": {
     "own": null,
     "accepts": [],
@@ -4243,5 +4288,15 @@
     "own": null,
     "accepts": [],
     "acceptsAll": true
+  },
+  "minitries:176149544": {
+    "own": "예장 통합",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "minitries:176248722": {
+    "own": null,
+    "accepts": [],
+    "acceptsAll": false
   }
 }
