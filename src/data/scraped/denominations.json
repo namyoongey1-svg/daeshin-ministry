@@ -3254,6 +3254,26 @@
     "accepts": [],
     "acceptsAll": false
   },
+  "baekseok:61781": {
+    "own": "예장 백석",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61782": {
+    "own": null,
+    "accepts": [],
+    "acceptsAll": true
+  },
+  "baekseok:61784": {
+    "own": "예장 백석",
+    "accepts": [],
+    "acceptsAll": false
+  },
+  "baekseok:61786": {
+    "own": null,
+    "accepts": [],
+    "acceptsAll": false
+  },
   "minitries:167946847": {
     "own": null,
     "accepts": [],
@@ -4647,6 +4667,14 @@
   "minitries:177065998": {
     "own": null,
     "accepts": [],
+    "acceptsAll": false
+  },
+  "minitries:177135654": {
+    "own": null,
+    "accepts": [
+      "기독교대한감리회",
+      "기독교대한성결교회"
+    ],
     "acceptsAll": false
   }
 }
