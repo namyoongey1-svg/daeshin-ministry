@@ -1,6 +1,1687 @@
 [
   {
     "source": "puts",
+    "externalId": "162964",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162964&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "온누리교회 차세대에서 파트교역자님을 모시고자 합니다.",
+    "church": "온누리교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162963",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162963&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "대조제일교회에서 아동부 교육전도사님을 청빙합니다.",
+    "church": "대조제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "아동부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162962",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162962&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "대학촌교회에서 유아유치부 교육목사를 초빙합니다.",
+    "church": "대학촌교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [
+      "유아유치부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162961",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162961&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "안양 석수중앙교회에서 아동부 교역자님을 모십니다",
+    "church": "석수중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [
+      "아동부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162960",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162960&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "풍기동부교회에서 전임사역자(전도사 또는 부목사)를 청빙합니다.",
+    "church": "풍기동부교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162959",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162959&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "서울 시온의빛교회 교육부 파트 교역자를 모십니다(기존 지원자 유효)",
+    "church": "시온의빛교회",
+    "regionRaw": "서울",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162958",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162958&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "구파발교회에서 어와나 사역자를 청빙합니다.",
+    "church": "구파발교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162957",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162957&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "휘경동 성문교회에서 [전임 전도사, 준전임 및 교육 교역자]를 모십니다",
+    "church": "성문교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kosin",
+    "externalId": "34891",
+    "url": "https://www.kts.ac.kr/home/pinvit/34891",
+    "title": "전남동부노회 심미교회(전남동부노회)에서 귀한 목사님을 담임으로 청빙합니다.",
+    "church": "심미교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "담임목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:48.220Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28433",
+    "url": "https://kehc.org/home/recruit/read_post/28433",
+    "title": "서울 강남 지방 영동중앙교회에서 파트 사역자를 모십니다. [어린이부]",
+    "church": "영동중앙교회",
+    "regionRaw": "서울",
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:51.346Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1tyerj5",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=40Z7BQkD3i",
+    "title": "준전임으로 행정과 찬양사역을 하실 목사님(전도사님)을 모십니 …",
+    "church": "청라 세계비전교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "교육전도사",
+      "찬양사역자"
+    ],
+    "departments": [
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "찬양사역",
+      "유초등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-10T03:52:01.488Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1o9sgit",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Dk7u6uX8L",
+    "title": "테스트삭제예정",
+    "church": "테스트 삭제 예정",
+    "regionRaw": "전국",
+    "region": null,
+    "positions": [],
+    "departments": [
+      "유아유치부"
+    ],
+    "tagsRaw": [
+      "유아유치부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-04T10:51:33.123Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1myg3o1",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4IBuQKQoGw",
+    "title": "영유치부 파트 사역자 1명을 정중히 모십니다.",
+    "church": "방주교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "부목사",
+      "교육전도사"
+    ],
+    "departments": [
+      "유아유치부"
+    ],
+    "tagsRaw": [
+      "교육목사",
+      "교육전도사",
+      "유아유치부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-14T01:53:25.683Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1m9bk4d",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=26u3Hoe6mi",
+    "title": "2027년 순복음의정부교회 청년부 사역자를 청빙합니다.",
+    "church": "순복음의정부교회",
+    "regionRaw": "서울 외",
+    "region": null,
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [
+      "찬양사역",
+      "청년부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-18T01:03:36.644Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1l64w81",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5U8xtUO9T8",
+    "title": "교회부설다함께돌봄센터에서 사역하실분 또는 한국어강의 하실 …",
+    "church": "빛오름선교교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "부목사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육목사",
+      "교육전도사",
+      "외국인사역"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-17T01:57:53.649Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1emyivd",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=13zMd9sXxi",
+    "title": "유초등부 청소년부 교육전도사님 청빙합니다.",
+    "church": "한누리교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-21T00:48:02.945Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1e59s7k",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4jnQQ7dOIC",
+    "title": "서울 시온의빛교회에서 교육 교역자를 청빙합니다.",
+    "church": "시온의빛교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "아동부",
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "아동부",
+      "유초등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-18T03:11:17.915Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1d2e0ks",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Y82Fj7mYf",
+    "title": "새로운 시즌을 맞이한 신창교회(서울 도봉구)에서 전임교역자를 …",
+    "church": "신창교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "부목사",
+      "전도사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "부목사",
+      "전임전도사",
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-10-12T00:46:42.708Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1bdoews",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5kk7j428AX",
+    "title": "교육전도사(유치부)님을 모십니다",
+    "church": "무지개교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-10-31T01:08:36.305Z",
+    "listingCount": 3,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "17hleej",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1i0maIO0Ot",
+    "title": "군포참사랑교회에서 초등부 교역자 모집합니다(주일파트사역)",
+    "church": "참사랑교회",
+    "regionRaw": "전국",
+    "region": null,
+    "positions": [
+      "부목사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육목사",
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-14T09:44:29.560Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "169q6o4",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3762ThaIeg",
+    "title": "순복음성북교회 교구(전임) 사역자 모집",
+    "church": "여의도순복음성북교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "부목사",
+      "전도사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "부목사",
+      "전임전도사",
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "14noy9c",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1XLYHAOl8a",
+    "title": "김포벧엘교회 유치부 파트 전도사님을 모십니다.",
+    "church": "김포벧엘교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [],
+    "departments": [
+      "유아유치부"
+    ],
+    "tagsRaw": [
+      "유아유치부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-22T02:56:22.951Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "14azx4q",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5huD56aORZ",
+    "title": "교육부서 파트타임 전도사님(강도사님)을 모십니다.",
+    "church": "청라 세계비전교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "유초등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-10T03:52:01.488Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "10rz7gd",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2BM9AnWXEb",
+    "title": "병점 임마누엘 교회 중고등부 교육부서 담당 파트 사역자 모집( …",
+    "church": "병점 임마누엘 교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "부목사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육목사",
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-20T00:12:20.326Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "106fpg9",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4gMqtn0Rh1",
+    "title": "[대한예수교장로회(순장) 동천교회] 유치부 교육전도사(파트)님 …",
+    "church": "대한예수교장로회동천교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유아유치부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "유아유치부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-16T09:39:52.094Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0zd9gi9",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1LAz1G3mGo",
+    "title": "[서울] 도신교회에서 중고등부 사역자를 모십니다.",
+    "church": "도신교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [],
+    "departments": [
+      "청년부",
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "청년부",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0xwmczh",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6McJ9Vy0m2",
+    "title": "부천영성교회에 중고등부 파트사역자를 모십니다.",
+    "church": "영성교회",
+    "regionRaw": "서울 외",
+    "region": null,
+    "positions": [
+      "부목사",
+      "교육전도사"
+    ],
+    "departments": [
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "교육목사",
+      "교육전도사",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0wqka02",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=39RjtERD3m",
+    "title": "중고등부 교육전도사님을 모십니다.",
+    "church": "성문전원교회",
+    "regionRaw": "충남",
+    "region": "충남",
+    "positions": [
+      "전도사",
+      "교육전도사"
+    ],
+    "departments": [
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "전임전도사",
+      "교육전도사",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-19T02:52:21.483Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0tuzcx6",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4YrfT8RXPl",
+    "title": "[서울] 새생명교회에서 주일학교를 섬길 파트 사역자를 모십니다…",
+    "church": "새생명교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [],
+    "departments": [
+      "중고등부",
+      "아동부",
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "중고등부",
+      "아동부",
+      "유초등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-11T11:13:30.346Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0sys83u",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=38EGKiQJfW",
+    "title": "교육전도사를 초빙합니다",
+    "church": "예람교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "청년부",
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "청년부",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-21T00:48:02.945Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0qwdw23",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=20soXN1Ynj",
+    "title": "중고등부 전임목사님을 모십니다",
+    "church": "서부제일교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "부목사",
+      "찬양사역자"
+    ],
+    "departments": [
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "부목사",
+      "찬양사역",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-17T01:57:53.649Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0nv6fui",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Lis4KF8y6",
+    "title": "해외 남미 파라과이 아순시온) 남,여 교역자(교육,전임)를 모십 …",
+    "church": "남미 파라과이 아순시온교회",
+    "regionRaw": "해외",
+    "region": null,
+    "positions": [
+      "부목사",
+      "전도사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "부목사",
+      "전임전도사",
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-10-31T01:08:36.305Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0nc27tj",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3TzqHXlxEd",
+    "title": "예배 반주자 (드럼, 베이스 기타) 모십니다.",
+    "church": "한누리교회",
+    "regionRaw": "서울 외",
+    "region": null,
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "찬양사역"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0n348pg",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=401K7YCSLe",
+    "title": "성남 신지교회에서 함께 동역하실 전임 사역자를 모십니다.",
+    "church": "신지교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "부목사"
+    ],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [
+      "부목사",
+      "청년부",
+      "기타"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-10-21T00:12:10.783Z",
+    "listingCount": 24,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0j5anrs",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4l9C3l0TuS",
+    "title": "성민교회에서 주일학교 파트 사역자를 모십니다",
+    "church": "안산성민교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [],
+    "departments": [
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "유초등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-07T01:20:27.926Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0iv1phb",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3bsJMktiCW",
+    "title": "인천 낮은숲교회에서 교구심방과 유아유치부를 섬길 사역자를 구…",
+    "church": "낮은숲교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "전도사"
+    ],
+    "departments": [
+      "유아유치부"
+    ],
+    "tagsRaw": [
+      "심방전도사",
+      "유아유치부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-17T04:13:32.107Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0cx3mez",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=12nomtBQUo",
+    "title": "[원주] 원남장로교회에서 부목사님 한분을 모십니다.",
+    "church": "원남장로교회",
+    "regionRaw": "강원",
+    "region": "강원",
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "부목사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-04T10:51:33.123Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0cw2t80",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4M6khVJScE",
+    "title": "서울 광진구 동서울성현교회에서 파트 사역자를 청빙합니다",
+    "church": "동서울성현교회",
+    "regionRaw": "서울 외",
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-15T15:49:16.783Z",
+    "listingCount": 2,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0btifnz",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=r2ikkgdEN",
+    "title": "청년부 교역자",
+    "church": "순복음도농교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "부목사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육목사",
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-18T01:03:36.644Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "07xxbdh",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1mQUaFScUS",
+    "title": "영화교회에서 파트 사역자(2명)를 모십니다",
+    "church": "영화교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "부목사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육목사",
+      "교육전도사",
+      "기타"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-02T17:05:08.611Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "04tvzgm",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=546TiYPz0O",
+    "title": "교육전도사",
+    "church": "예수로교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-18T01:03:36.644Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "00ag00v",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wZFI6VNzZ",
+    "title": "밝은빛교회 청소년,청년사역자 모집",
+    "church": "지구촌교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "전도사"
+    ],
+    "departments": [
+      "청년부",
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "전임전도사",
+      "청년부",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-16T09:39:52.094Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "baekseok",
+    "externalId": "61874",
+    "url": "https://www.bu.ac.kr/bbs/graduateschool/1110/61874/artclView.do",
+    "title": "[인천시 미추홀구] 용현동교회",
+    "church": "용현동교회",
+    "regionRaw": "인천시 미추홀구",
+    "region": "인천",
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:31.820Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "baekseok",
+    "externalId": "61873",
+    "url": "https://www.bu.ac.kr/bbs/graduateschool/1110/61873/artclView.do",
+    "title": "[대전시 유성구] 전민새생명교회",
+    "church": "전민새생명교회",
+    "regionRaw": "대전시 유성구",
+    "region": "대전",
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:31.820Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "baekseok",
+    "externalId": "61872",
+    "url": "https://www.bu.ac.kr/bbs/graduateschool/1110/61872/artclView.do",
+    "title": "[경기도 안양시] 나무십자가교회",
+    "church": "나무십자가교회",
+    "regionRaw": "경기도 안양시",
+    "region": "경기",
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:31.820Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "baekseok",
+    "externalId": "61871",
+    "url": "https://www.bu.ac.kr/bbs/graduateschool/1110/61871/artclView.do",
+    "title": "[서울시 도봉구] 한길교회",
+    "church": "한길교회",
+    "regionRaw": "서울시 도봉구",
+    "region": "서울",
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:31.820Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "baekseok",
+    "externalId": "61870",
+    "url": "https://www.bu.ac.kr/bbs/graduateschool/1110/61870/artclView.do",
+    "title": "[서울시 송파구] 푸른교회",
+    "church": "푸른교회",
+    "regionRaw": "서울시 송파구",
+    "region": "서울",
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-23",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:31.820Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162956",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162956&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "수송교회에서 준전임 목회자를 청빙합니다.",
+    "church": "수송교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162955",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162955&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "무주 설천교회 피아노 반주자 청빙",
+    "church": "설천교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162954",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162954&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "영신교회 2명 준전임 (목사 또는 전도사) 청빙합니다. 사례비 수정",
+    "church": "영신교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162953",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162953&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "백양로교회 영유아부 교육전도사(교육목사) 청빙",
+    "church": "백양로교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유아부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162951",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162951&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "브니엘교회(경기 군포시 산본동)에서 소년부(초4.5,6년) 교육담당 파트목회자를 청빙합니다.",
+    "church": "브니엘교회",
+    "regionRaw": "군포시",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162950",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162950&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "더온누리교회에서 하나님 나라를 함께 세워갈 동역자를 기다립니다.",
+    "church": "더온누리교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162949",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162949&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "푸른비전교회에서 함께 사역할 교육전도사님을 청빙합니다.",
+    "church": "푸른비전교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162947",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162947&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "화전교회(경기도 고양시)에서 준전임교역자를 모십니다 (파트도 가능)",
+    "church": "화전교회",
+    "regionRaw": "고양시",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162946",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162946&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "[큰은혜교회] 유년부 준전임사역자를 구합니다",
+    "church": "큰은혜교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162945",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162945&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "*끌어올림*(성남)신광교회에서 초등부 교육 전도사(목사)님을 정중히 청빙합니다.",
+    "church": "신광교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "초등부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162944",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162944&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "금성교회(마곡)에서 솔리스트(베이스)를 모십니다.",
+    "church": "금성교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162943",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162943&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "송파 성은교회에서 부목사님을 모십니다.",
+    "church": "성은교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162942",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162942&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "천안 온누리비전교회에서 교육전도사님을 모십니다.",
+    "church": "온누리비전교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162941",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162941&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "대구 수성구 고산동부교회에서 함께 동역할 교역자님(부목사)을 청빙합니다-기존이력서 유효",
+    "church": "예장통합 동남노회 고산동부교회",
+    "regionRaw": "대구",
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162940",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162940&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "2027년 칭기즈칸 리더십 아카데미 안내",
+    "church": null,
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162939",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162939&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "(부산 초읍) 성광교회 청년부 준전임 사역자를 청빙합니다.",
+    "church": "성광교회",
+    "regionRaw": "부산",
+    "region": null,
+    "positions": [],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162938",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162938&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "포항동일교회 청년부 교육목사 or 교육전도사님을 청빙합니다.",
+    "church": "포항동일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162937",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162937&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "온누리교회 수원 캠퍼스 차세대 파트 교역자 청빙(기존 지원자 유효)",
+    "church": "온누리교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162936",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162936&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "양산교회(고신, 부산중부노회)에서 신실한 전임 여전도사님을 모십니다.",
+    "church": "양산교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162935",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162935&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "서울 휘경교회에서 청소년부 사역자를 청빙합니다.",
+    "church": "휘경교회",
+    "regionRaw": "서울",
+    "region": null,
+    "positions": [],
+    "departments": [
+      "청소년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162934",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162934&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "대전 신흥교회 부목사님을 청빙합니다.",
+    "church": "신흥교회",
+    "regionRaw": "대전",
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162933",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162933&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "무학교회 청년부 예닮공동체 찬양사역자(간사)를 모십니다.",
+    "church": "무학교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162932",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162932&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "부산 희망교회에서 부목사님 또는 전임전도사님을 모십니다.",
+    "church": "희망교회",
+    "regionRaw": "부산",
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162931",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162931&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "상남교회(창원) 전임 부목사 청빙",
+    "church": "상남교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162930",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162930&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "목포평안교회에서 교역자를 모십니다 (부목사 또는 전임전도사, 교육전도사) [기존지원자 유효]",
+    "church": "목포평안교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162929",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162929&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "서강교회 중고등부 교육전도사 청빙합니다.",
+    "church": "서강교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "중고등부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162928",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162928&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "오류동장로교회에서 중등부를 맡을 사역자를 청빙합니다.",
+    "church": "오류동장로교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [
+      "중등부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162927",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162927&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "서소문교회에서 영유아부(교육전도사) 교역자를 청빙합니다.",
+    "church": "서소문교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유아부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162926",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162926&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "행복을전하는교회 아동부 남성 교육전도사님(교육목사님) 청빙합니다!",
+    "church": "행복을전하는교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "아동부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "162925",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162925&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "동성교회에서 파트교역자를 청빙합니다.(교육전도사 또는 교육목사)",
+    "church": "동성교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:42.020Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
     "externalId": "162924",
     "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162924&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
     "title": "분당 갈보리교회 찬양및 훈련학교 사역자 청빙",
@@ -519,6 +2200,26 @@
   },
   {
     "source": "kosin",
+    "externalId": "34890",
+    "url": "https://www.kts.ac.kr/home/pinvit/34890",
+    "title": "기타 인천제일교회(백석) 후임 교역자(부목사/강도사/전도사) 청빙합니다.",
+    "church": "인천제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:48.220Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kosin",
     "externalId": "34889",
     "url": "https://www.kts.ac.kr/home/pinvit/34889",
     "title": "부산노회 부산성산교회(부산노회) 부목사(강도사, 신대원 졸업예정자) 청빙합니다.",
@@ -534,6 +2235,92 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-22T02:57:07.460Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28432",
+    "url": "https://kehc.org/home/recruit/read_post/28432",
+    "title": "부교역자 청빙",
+    "church": null,
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "목사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:51.346Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28431",
+    "url": "https://kehc.org/home/recruit/read_post/28431",
+    "title": "서울남지방 서울수정교회에서 음향간사님을 모십니다.",
+    "church": "서울수정교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [
+      "음악사역자"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:51.346Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28430",
+    "url": "https://kehc.org/home/recruit/read_post/28430",
+    "title": "The더좋은교회에서 전담교역자를 모십니다.",
+    "church": "The더좋은교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "목사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:51.346Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28429",
+    "url": "https://kehc.org/home/recruit/read_post/28429",
+    "title": "서울중앙교회 준전담목회자를 모십니다(기존 전임목회자 청빙과 별도).",
+    "church": "서울중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "목사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:51.346Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -561,29 +2348,292 @@
     "closedAt": null
   },
   {
-    "source": "godpeople",
-    "externalId": "1tyerj5",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=40Z7BQkD3i",
-    "title": "준전임으로 행정과 찬양사역을 하실 목사님(전도사님)을 모십니 …",
-    "church": "청라 세계비전교회",
-    "regionRaw": "인천",
-    "region": "인천",
-    "positions": [
-      "교육전도사",
-      "찬양사역자"
+    "source": "hapdong",
+    "externalId": "16648",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16648",
+    "title": "도봉구 창동 한길교회에서 전임 혹은 준전임 동역자를 모십니다",
+    "church": "한길교회",
+    "regionRaw": "도봉구",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:44.993Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16647",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16647",
+    "title": "안양 비산동에 위치한 남서울평촌교회(합신)에서 파트 교역자를 청빙합니다.",
+    "church": "남서울평촌교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:44.993Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16646",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16646",
+    "title": "서울 용산 우리교회에서 유치부 사역자를 모십니다! (파트)",
+    "church": "우리교회",
+    "regionRaw": "서울",
+    "region": null,
+    "positions": [],
+    "departments": [
+      "유치부"
     ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:44.993Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16645",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16645",
+    "title": "엘사랑교회(분당우리교회 분립개척)에서 동역자를 모십니다(전임 교구).",
+    "church": "엘사랑교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:44.993Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16644",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16644",
+    "title": "[청빙] 인천제일교회(백석)에서 함께 동역할 후임 교역자(부목사/강도사/전도사)를 모십니다.",
+    "church": "인천제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:44.993Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16643",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16643",
+    "title": "양산교회(고신, 부산중부노회)에서 신실한 전임 여전도사님을 모십니다.",
+    "church": "양산교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:44.993Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16642",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16642",
+    "title": "성남 신지교회에서 함께 동역하실 전임 사역자를 모십니다!",
+    "church": "신지교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-23T01:50:44.993Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16641",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16641",
+    "title": "★ 부평중앙교회에서 함께 할 동역자를 모십니다! ★( 유치/유초등부)",
+    "church": "부평중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
     "departments": [
       "유초등부"
     ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-22T02:57:03.844Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16640",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16640",
+    "title": "온수교회(합신, 서서울노회)에서 함께 섬길 교역자를 청빙합니다(전임2)",
+    "church": "온수교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-22T02:57:03.844Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16639",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16639",
+    "title": "대전 전민새생명교회 전임심방여자전도사 초빙",
+    "church": "전민새생명교회",
+    "regionRaw": "대전",
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-22T02:57:03.844Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1xozk57",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2zoiCDCtHM",
+    "title": "서울 대망교회에서 심방전도사님을 모십니다.",
+    "church": "대망교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
     "tagsRaw": [
-      "교육전도사",
-      "찬양사역",
+      "심방전도사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-09-20T09:15:15.303Z",
+    "listingCount": 8,
+    "lastSeenAt": "2026-09-20T09:15:15.303Z",
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1x16pyd",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=35eYxnKqrh",
+    "title": "대한예수교장로회 백석 인천제일교회 후임 교역자 부목사 강도사…",
+    "church": "인천제일교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "부목사"
+    ],
+    "departments": [
+      "다음세대"
+    ],
+    "tagsRaw": [
+      "부목사 강도사 전도사 교구 다음세대 풀타임"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-10-28T00:47:39.405Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1w27glg",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6DSO1y10Zu",
+    "title": "[호주 높은뜻브리즈번교회] 파트타임 청빙 공고",
+    "church": "높은뜻 브리즈번 교회",
+    "regionRaw": "해외",
+    "region": null,
+    "positions": [],
+    "departments": [
+      "중고등부",
+      "아동부",
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "중고등부",
+      "아동부",
       "유초등부"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-10T03:52:01.488Z",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1sjdv06",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2WSLzYMLYk",
+    "title": "더온누리교회에서 하나님 나라를 세워갈 동역자를 기다립니다.",
+    "church": "더온누리교회",
+    "regionRaw": "전북",
+    "region": "전북",
+    "positions": [
+      "부목사"
+    ],
+    "departments": [
+      "청년부",
+      "중고등부"
+    ],
+    "tagsRaw": [
+      "부목사",
+      "청년부",
+      "중고등부"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -614,51 +2664,117 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1m9bk4d",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=26u3Hoe6mi",
-    "title": "2027년 순복음의정부교회 청년부 사역자를 청빙합니다.",
-    "church": "순복음의정부교회",
-    "regionRaw": "서울 외",
-    "region": null,
+    "externalId": "1r6td9p",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5FgdwMlI1f",
+    "title": "인천 도화교회에서 심방전도사님을 청빙합니다.",
+    "church": "도화교회",
+    "regionRaw": "인천",
+    "region": "인천",
     "positions": [
-      "찬양사역자"
+      "전도사"
     ],
-    "departments": [
-      "청년부"
-    ],
+    "departments": [],
     "tagsRaw": [
-      "찬양사역",
-      "청년부"
+      "전임전도사",
+      "심방전도사"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-18T01:03:36.644Z",
+    "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
     "closedAt": null
   },
   {
     "source": "godpeople",
-    "externalId": "1l64w81",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5U8xtUO9T8",
-    "title": "교회부설다함께돌봄센터에서 사역하실분 또는 한국어강의 하실 …",
-    "church": "빛오름선교교회",
-    "regionRaw": "경기",
-    "region": "경기",
+    "externalId": "1oq435a",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3mJgWRN3N9",
+    "title": "♥ [서울]동도교회 전임 동역자를 청빙합니다.♥",
+    "church": "동도교회",
+    "regionRaw": "서울",
+    "region": "서울",
     "positions": [
-      "부목사",
-      "교육전도사"
+      "부목사"
     ],
     "departments": [],
     "tagsRaw": [
       "교육목사",
-      "교육전도사",
-      "외국인사역"
+      "부목사"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-17T01:57:53.649Z",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1mbr898",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2E8VkTmwXu",
+    "title": "성가대 지휘자를 찾습니다.",
+    "church": "감사와찬양교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "찬양사역"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1m01uet",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4bxQV6hjH0",
+    "title": "부목사, 전임 전도사",
+    "church": "순복음제주도중앙교회",
+    "regionRaw": "전국 외",
+    "region": null,
+    "positions": [
+      "부목사",
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "부목사",
+      "전임전도사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-08T07:19:23.802Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1ktvnwl",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2fO4pmPdpU",
+    "title": "[서울] 도신교회에서 교육 전도사를 청빙합니다.",
+    "church": "도신교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "교육전도사",
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육전도사",
+      "찬양사역"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -685,7 +2801,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -714,6 +2830,82 @@
   },
   {
     "source": "godpeople",
+    "externalId": "1jgdeyg",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4YrfT8RmF7",
+    "title": "부목사님 1분을 정중히 모십니다",
+    "church": "의정부 신광교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육목사",
+      "부목사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-11T11:13:30.346Z",
+    "listingCount": 3,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1i78zxe",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7MuAmAHI7b",
+    "title": "신광교회에서 유초등부 (준전임 또는 파트) 전도사님을 간절히 …",
+    "church": "새로운빛 신광교회(양천구)",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "유초등부"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-11T11:13:30.346Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1h91m0x",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4cZvoXc9Ko",
+    "title": "사역자를 모십니다",
+    "church": "평강교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "청년부",
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "청년부",
+      "유초등부"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-09-20T09:15:18.156Z",
+    "listingCount": 1,
+    "lastSeenAt": "2026-09-20T09:15:18.156Z",
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
     "externalId": "1h6il8d",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3E0eJF1yAl",
     "title": "인천 부평신촌교회 전임전도사님 또는 부목사님을 청빙합니다.",
@@ -738,26 +2930,50 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1emyivd",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=13zMd9sXxi",
-    "title": "유초등부 청소년부 교육전도사님 청빙합니다.",
-    "church": "한누리교회",
-    "regionRaw": "경기",
-    "region": "경기",
+    "externalId": "1gofhge",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4B65ASmUjg",
+    "title": "예배, 미디어, 사무행정 사역자 모집 (전임 혹은 준전임)",
+    "church": "어웨이크닝",
+    "regionRaw": "충남",
+    "region": "충남",
     "positions": [
-      "교육전도사"
+      "부목사",
+      "전도사",
+      "찬양사역자"
     ],
-    "departments": [
-      "중고등부"
-    ],
+    "departments": [],
     "tagsRaw": [
-      "교육전도사",
-      "중고등부"
+      "부목사",
+      "전임전도사",
+      "찬양사역"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-21T00:48:02.945Z",
+    "collectedAt": "2026-09-20T09:15:15.303Z",
+    "listingCount": 1,
+    "lastSeenAt": "2026-09-20T09:15:15.303Z",
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "1gkpx7i",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5XJraYk6D8",
+    "title": "인천 도화교회에서 파트타임 전도사(아동부)님을 모십니다.",
+    "church": "도화교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-11-21T02:53:26.803Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -787,24 +3003,29 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1bdoews",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5kk7j428AX",
-    "title": "교육전도사(유치부)님을 모십니다",
-    "church": "무지개교회",
+    "externalId": "1a02w9n",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4fHDFq5JsF",
+    "title": "초등부 파트 사역자 찾습니다(시흥)",
+    "church": "천성교회",
     "regionRaw": "경기",
     "region": "경기",
     "positions": [
-      "교육전도사"
+      "교육전도사",
+      "찬양사역자"
     ],
-    "departments": [],
+    "departments": [
+      "유초등부"
+    ],
     "tagsRaw": [
-      "교육전도사"
+      "교육전도사",
+      "찬양사역",
+      "유초등부"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-10-31T01:08:36.305Z",
-    "listingCount": 3,
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
     "closedAt": null
   },
   {
@@ -863,25 +3084,28 @@
   },
   {
     "source": "godpeople",
-    "externalId": "17hleej",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1i0maIO0Ot",
-    "title": "군포참사랑교회에서 초등부 교역자 모집합니다(주일파트사역)",
-    "church": "참사랑교회",
-    "regionRaw": "전국",
-    "region": null,
+    "externalId": "153kpum",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2b2JYJnzfx",
+    "title": "갈릴리교회에서 유초등부 사역자를 모십니다",
+    "church": "갈릴리교회",
+    "regionRaw": "서울",
+    "region": "서울",
     "positions": [
       "부목사",
       "교육전도사"
     ],
-    "departments": [],
+    "departments": [
+      "유초등부"
+    ],
     "tagsRaw": [
       "교육목사",
-      "교육전도사"
+      "교육전도사",
+      "유초등부"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-14T09:44:29.560Z",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -913,107 +3137,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "14azx4q",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5huD56aORZ",
-    "title": "교육부서 파트타임 전도사님(강도사님)을 모십니다.",
-    "church": "청라 세계비전교회",
-    "regionRaw": "인천",
-    "region": "인천",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [
-      "유초등부"
-    ],
-    "tagsRaw": [
-      "교육전도사",
-      "유초등부"
-    ],
-    "postedAt": "2026-12-22",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-10T03:52:01.488Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "10rz7gd",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2BM9AnWXEb",
-    "title": "병점 임마누엘 교회 중고등부 교육부서 담당 파트 사역자 모집( …",
-    "church": "병점 임마누엘 교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [
-      "부목사",
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육목사",
-      "교육전도사"
-    ],
-    "postedAt": "2026-12-22",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-20T00:12:20.326Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "106fpg9",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4gMqtn0Rh1",
-    "title": "[대한예수교장로회(순장) 동천교회] 유치부 교육전도사(파트)님 …",
-    "church": "대한예수교장로회동천교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [
-      "유아유치부"
-    ],
-    "tagsRaw": [
-      "교육전도사",
-      "유아유치부"
-    ],
-    "postedAt": "2026-12-22",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-16T09:39:52.094Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0wqka02",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=39RjtERD3m",
-    "title": "중고등부 교육전도사님을 모십니다.",
-    "church": "성문전원교회",
-    "regionRaw": "충남",
-    "region": "충남",
-    "positions": [
-      "전도사",
-      "교육전도사"
-    ],
-    "departments": [
-      "중고등부"
-    ],
-    "tagsRaw": [
-      "전임전도사",
-      "교육전도사",
-      "중고등부"
-    ],
-    "postedAt": "2026-12-22",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-19T02:52:21.483Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "0ugwrby",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4dhs4I3LK6",
     "title": "대원교회 금요찬양집회(Dwave 워십) 드럼 사역자를 모십니다",
@@ -1031,7 +3154,7 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
-    "listingCount": 2,
+    "listingCount": 1,
     "closedAt": null
   },
   {
@@ -1063,27 +3186,23 @@
   },
   {
     "source": "godpeople",
-    "externalId": "0tuzcx6",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4YrfT8RXPl",
-    "title": "[서울] 새생명교회에서 주일학교를 섬길 파트 사역자를 모십니다…",
-    "church": "새생명교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [],
-    "departments": [
-      "중고등부",
-      "아동부",
-      "유초등부"
+    "externalId": "0trao6u",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5UuxEWw2za",
+    "title": "교육전도사(파트)",
+    "church": "순복음제주도중앙교회",
+    "regionRaw": "제주",
+    "region": "제주",
+    "positions": [
+      "교육전도사"
     ],
+    "departments": [],
     "tagsRaw": [
-      "중고등부",
-      "아동부",
-      "유초등부"
+      "교육전도사"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-11T11:13:30.346Z",
+    "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -1104,60 +3223,6 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0sys83u",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=38EGKiQJfW",
-    "title": "교육전도사를 초빙합니다",
-    "church": "예람교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [
-      "청년부",
-      "중고등부"
-    ],
-    "tagsRaw": [
-      "교육전도사",
-      "청년부",
-      "중고등부"
-    ],
-    "postedAt": "2026-12-22",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-21T00:48:02.945Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0qwdw23",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=20soXN1Ynj",
-    "title": "중고등부 전임목사님을 모십니다",
-    "church": "서부제일교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "부목사",
-      "찬양사역자"
-    ],
-    "departments": [
-      "중고등부"
-    ],
-    "tagsRaw": [
-      "부목사",
-      "찬양사역",
-      "중고등부"
-    ],
-    "postedAt": "2026-12-22",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -1190,52 +3255,93 @@
   },
   {
     "source": "godpeople",
-    "externalId": "0nv6fui",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Lis4KF8y6",
-    "title": "해외 남미 파라과이 아순시온) 남,여 교역자(교육,전임)를 모십 …",
-    "church": "남미 파라과이 아순시온교회",
-    "regionRaw": "해외",
-    "region": null,
+    "externalId": "0qfpevp",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5TemQGqkuI",
+    "title": "준전임 목사님. 파트 전도사님 모십니다.",
+    "church": "청명교회",
+    "regionRaw": "서울",
+    "region": "서울",
     "positions": [
       "부목사",
-      "전도사",
-      "교육전도사"
+      "교육전도사",
+      "찬양사역자"
     ],
     "departments": [],
     "tagsRaw": [
-      "부목사",
-      "전임전도사",
-      "교육전도사"
+      "교육목사",
+      "교육전도사",
+      "찬양사역"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-10-31T01:08:36.305Z",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
     "closedAt": null
   },
   {
     "source": "godpeople",
-    "externalId": "0iv1phb",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3bsJMktiCW",
-    "title": "인천 낮은숲교회에서 교구심방과 유아유치부를 섬길 사역자를 구…",
-    "church": "낮은숲교회",
-    "regionRaw": "인천",
-    "region": "인천",
+    "externalId": "0kmx1xe",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=72jkgqcxAJ",
+    "title": "2027년도 여의도순복음교회 신규교역자 모집 안내",
+    "church": "여의도순복음교회",
+    "regionRaw": "전국",
+    "region": null,
     "positions": [
       "전도사"
     ],
-    "departments": [
-      "유아유치부"
-    ],
+    "departments": [],
     "tagsRaw": [
-      "심방전도사",
-      "유아유치부"
+      "전임전도사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": "2027-01-03",
+    "deadlineText": "2027-01-03",
+    "collectedAt": "2026-11-05T01:52:54.705Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0iubb7f",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3Zi1hI6WCq",
+    "title": "지휘자님 모십니다(진향교회)",
+    "church": "진향교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "찬양사역"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-17T04:13:32.107Z",
+    "collectedAt": "2026-12-21T00:48:02.945Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0im99x6",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=17R6Kx3xiz",
+    "title": "예수소망교회에서 지휘자를 모십니다",
+    "church": "예수소망교회",
+    "regionRaw": "서울",
+    "region": "서울",
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "찬양사역"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -1266,50 +3372,171 @@
   },
   {
     "source": "godpeople",
-    "externalId": "0btifnz",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=r2ikkgdEN",
-    "title": "청년부 교역자",
-    "church": "순복음도농교회",
+    "externalId": "0gso1ke",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2HeqexsXgY",
+    "title": "중고등부, 청년부 교육전도사님을 모십니다",
+    "church": "선한교회",
     "regionRaw": "경기",
     "region": "경기",
     "positions": [
-      "부목사",
       "교육전도사"
     ],
     "departments": [],
     "tagsRaw": [
-      "교육목사",
       "교육전도사"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-18T01:03:36.644Z",
+    "collectedAt": "2026-09-30T00:48:19.678Z",
     "listingCount": 1,
     "closedAt": null
   },
   {
     "source": "godpeople",
-    "externalId": "07xxbdh",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1mQUaFScUS",
-    "title": "영화교회에서 파트 사역자(2명)를 모십니다",
-    "church": "영화교회",
-    "regionRaw": "경기",
-    "region": "경기",
+    "externalId": "0fkcufu",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5msQ9mllfq",
+    "title": "면류관교회에서 동역자를 정중히 모십니다.",
+    "church": "면류관교회",
+    "regionRaw": "서울",
+    "region": "서울",
     "positions": [
       "부목사",
       "교육전도사"
     ],
     "departments": [],
     "tagsRaw": [
-      "교육목사",
-      "교육전도사",
-      "기타"
+      "부목사",
+      "교육전도사"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-02T17:05:08.611Z",
+    "collectedAt": "2026-11-05T01:52:54.705Z",
+    "listingCount": 23,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0fdsgt1",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3Bg02T7KUp",
+    "title": "청소년부 파트타임 모십니다.",
+    "church": "인천제일교회",
+    "regionRaw": "인천",
+    "region": "인천",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0fc6hlc",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6McJ9VoUgY",
+    "title": "상록수명륜교회에서 함께하실 유초등부 파트 사역자님을 모십니 …",
+    "church": "상록수명륜교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "아동부",
+      "유초등부"
+    ],
+    "tagsRaw": [
+      "교육전도사",
+      "아동부",
+      "유초등부"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0cctp93",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6fqd8onnHC",
+    "title": "하나님을 사랑하고 영아부나 유초등부를 섬길 교역자를 모십니다…",
+    "church": "성산교회",
+    "regionRaw": "전국 외",
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [
+      "유초등부",
+      "유아유치부"
+    ],
+    "tagsRaw": [
+      "부목사",
+      "유초등부",
+      "유아유치부"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-13T09:19:59.315Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "0bh4mmp",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4W7I8IkxoP",
+    "title": "신철원제일교회에서 부목사님을 모십니다.",
+    "church": "신철원제일교회",
+    "regionRaw": "강원",
+    "region": "강원",
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "부목사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "godpeople",
+    "externalId": "09psh8b",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=17R6Kwxcul",
+    "title": "전임 사역자 및 교육 파트 사역자를 청빙합니다.",
+    "church": "은평교회",
+    "regionRaw": "경기",
+    "region": "경기",
+    "positions": [
+      "부목사",
+      "전도사",
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "교육목사",
+      "전임전도사",
+      "교육전도사"
+    ],
+    "postedAt": "2026-12-22",
+    "deadline": null,
+    "deadlineText": "채용시까지",
+    "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -1361,28 +3588,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "04tvzgm",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=546TiYPz0O",
-    "title": "교육전도사",
-    "church": "예수로교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육전도사"
-    ],
-    "postedAt": "2026-12-22",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-18T01:03:36.644Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "04pkhat",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3mhuHKygdT",
     "title": "반월제일교회에서 함께 동역할 중고등부 파트 사역자를 모십니다…",
@@ -1410,29 +3615,26 @@
   },
   {
     "source": "godpeople",
-    "externalId": "00ag00v",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wZFI6VNzZ",
-    "title": "밝은빛교회 청소년,청년사역자 모집",
-    "church": "지구촌교회",
+    "externalId": "01eyx68",
+    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4KpUzLMlzS",
+    "title": "유초등부, 중등부 파트 사역자를 모십니다.",
+    "church": "새힘교회",
     "regionRaw": "인천",
     "region": "인천",
-    "positions": [
-      "전도사"
-    ],
+    "positions": [],
     "departments": [
-      "청년부",
-      "중고등부"
+      "중고등부",
+      "유초등부"
     ],
     "tagsRaw": [
-      "전임전도사",
-      "청년부",
-      "중고등부"
+      "중고등부",
+      "유초등부"
     ],
     "postedAt": "2026-12-22",
     "deadline": null,
     "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-16T09:39:52.094Z",
-    "listingCount": 1,
+    "collectedAt": "2026-12-10T10:02:46.133Z",
+    "listingCount": 2,
     "closedAt": null
   },
   {
@@ -1637,12 +3839,16 @@
     "source": "puts",
     "externalId": "162886",
     "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=162886&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
-    "title": "미래를사는교회에서 사역자를 모십니다",
+    "title": "미래를사는교회에서 유아, 유치, 유년, 초등부 교육목사님(전도사님)을 모십니다",
     "church": "미래를사는교회",
     "regionRaw": null,
     "region": null,
-    "positions": [],
-    "departments": [],
+    "positions": [
+      "부목사"
+    ],
+    "departments": [
+      "초등부"
+    ],
     "tagsRaw": [],
     "postedAt": "2026-12-21",
     "deadline": null,
@@ -2281,33 +4487,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1myg3o1",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4IBuQKQoGw",
-    "title": "영유치부 파트 사역자 1명을 정중히 모십니다.",
-    "church": "방주교회",
-    "regionRaw": "인천",
-    "region": "인천",
-    "positions": [
-      "부목사",
-      "교육전도사"
-    ],
-    "departments": [
-      "유아유치부"
-    ],
-    "tagsRaw": [
-      "교육목사",
-      "교육전도사",
-      "유아유치부"
-    ],
-    "postedAt": "2026-12-21",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-14T01:53:25.683Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "1acmn9s",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4J0Ft8Tu3u",
     "title": "[서울][양천구] 하늘문교회 (예장 백석) 중고등부 담당(파트) 전…",
@@ -2433,28 +4612,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "14noy9c",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1XLYHAOl8a",
-    "title": "김포벧엘교회 유치부 파트 전도사님을 모십니다.",
-    "church": "김포벧엘교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [],
-    "departments": [
-      "유아유치부"
-    ],
-    "tagsRaw": [
-      "유아유치부"
-    ],
-    "postedAt": "2026-12-21",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-22T02:56:22.951Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "0wimwyn",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4CE8SparVI",
     "title": "시냇가푸른나무교회 교구목사 청빙 공고(추가 모집)",
@@ -2472,54 +4629,6 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0n348pg",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=401K7YCSLe",
-    "title": "성남 신지교회에서 함께 동역하실 전임 사역자를 모십니다.",
-    "church": "신지교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [
-      "부목사"
-    ],
-    "departments": [
-      "청년부"
-    ],
-    "tagsRaw": [
-      "부목사",
-      "청년부",
-      "기타"
-    ],
-    "postedAt": "2026-12-21",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-10-21T00:12:10.783Z",
-    "listingCount": 22,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0j5anrs",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4l9C3l0TuS",
-    "title": "성민교회에서 주일학교 파트 사역자를 모십니다",
-    "church": "안산성민교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [],
-    "departments": [
-      "유초등부"
-    ],
-    "tagsRaw": [
-      "유초등부"
-    ],
-    "postedAt": "2026-12-21",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -3237,7 +5346,7 @@
     "source": "kosin",
     "externalId": "34880",
     "url": "https://www.kts.ac.kr/home/pinvit/34880",
-    "title": "부산동부노회 꿈이있는교회에서 파트 사역자를 모십니다",
+    "title": "재공고 부산동부노회 꿈이있는교회에서 파트 사역자를 모십니다",
     "church": "꿈이있는교회",
     "regionRaw": null,
     "region": null,
@@ -3579,28 +5688,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "0iubb7f",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3Zi1hI6WCq",
-    "title": "지휘자님 모십니다(진향교회)",
-    "church": "진향교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "찬양사역자"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "찬양사역"
-    ],
-    "postedAt": "2026-12-20",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-21T00:48:02.945Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "0gtkppk",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1U6hrUBHKu",
     "title": "(천호동)동선교회 유치부, 초등부 파트교역자를 모십니다.",
@@ -3624,30 +5711,6 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0fkcufu",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5msQ9mllfq",
-    "title": "면류관교회에서 동역자를 정중히 모십니다.",
-    "church": "면류관교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "부목사",
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "부목사",
-      "교육전도사"
-    ],
-    "postedAt": "2026-12-20",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-05T01:52:54.705Z",
-    "listingCount": 22,
     "closedAt": null
   },
   {
@@ -4423,29 +6486,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1xozk57",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2zoiCDCtHM",
-    "title": "서울 대망교회에서 심방전도사님을 모십니다.",
-    "church": "대망교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "심방전도사"
-    ],
-    "postedAt": "2026-12-19",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-09-20T09:15:15.303Z",
-    "listingCount": 7,
-    "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "1wcgirq",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1GYmN7MIuv",
     "title": "교육전도사 청빙",
@@ -4492,78 +6532,6 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1r6td9p",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5FgdwMlI1f",
-    "title": "인천 도화교회에서 심방전도사님을 청빙합니다.",
-    "church": "도화교회",
-    "regionRaw": "인천",
-    "region": "인천",
-    "positions": [
-      "전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "전임전도사",
-      "심방전도사"
-    ],
-    "postedAt": "2026-12-19",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-02T17:05:08.611Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1gofhge",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4B65ASmUjg",
-    "title": "예배, 미디어, 사무행정 사역자 모집 (전임 혹은 준전임)",
-    "church": "어웨이크닝",
-    "regionRaw": "충남",
-    "region": "충남",
-    "positions": [
-      "부목사",
-      "전도사",
-      "찬양사역자"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "부목사",
-      "전임전도사",
-      "찬양사역"
-    ],
-    "postedAt": "2026-12-19",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-09-20T09:15:15.303Z",
-    "listingCount": 1,
-    "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1gkpx7i",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5XJraYk6D8",
-    "title": "인천 도화교회에서 파트타임 전도사(아동부)님을 모십니다.",
-    "church": "도화교회",
-    "regionRaw": "인천",
-    "region": "인천",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육전도사"
-    ],
-    "postedAt": "2026-12-19",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-21T02:53:26.803Z",
-    "listingCount": 1,
     "closedAt": null
   },
   {
@@ -4736,28 +6704,6 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0gso1ke",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2HeqexsXgY",
-    "title": "중고등부, 청년부 교육전도사님을 모십니다",
-    "church": "선한교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육전도사"
-    ],
-    "postedAt": "2026-12-19",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-09-30T00:48:19.678Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -6030,30 +7976,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1ktvnwl",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2fO4pmPdpU",
-    "title": "[서울] 도신교회에서 교육 전도사를 청빙합니다.",
-    "church": "도신교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "교육전도사",
-      "찬양사역자"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육전도사",
-      "찬양사역"
-    ],
-    "postedAt": "2026-12-18",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-02T17:05:10.839Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "1icxzf2",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=20UFekebOp",
     "title": "예배 기획과 다음세대에 소망을 품고 있는 전도사님을 모십니다",
@@ -6377,7 +8299,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -6476,7 +8398,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -6554,28 +8476,6 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0cx3mez",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=12nomtBQUo",
-    "title": "[원주] 원남장로교회에서 부목사님 한분을 모십니다.",
-    "church": "원남장로교회",
-    "regionRaw": "강원",
-    "region": "강원",
-    "positions": [
-      "부목사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "부목사"
-    ],
-    "postedAt": "2026-12-18",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -8467,30 +10367,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1m01uet",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4bxQV6hjH0",
-    "title": "부목사, 전임 전도사",
-    "church": "순복음제주도중앙교회",
-    "regionRaw": "전국 외",
-    "region": null,
-    "positions": [
-      "부목사",
-      "전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "부목사",
-      "전임전도사"
-    ],
-    "postedAt": "2026-12-17",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-08T07:19:23.802Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "1lcmm3h",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1xhGLRnRmg",
     "title": "좋은이웃교회 사역자 청빙 공고",
@@ -8617,7 +10493,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -8721,28 +10597,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "0trao6u",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5UuxEWw2za",
-    "title": "교육전도사(파트)",
-    "church": "순복음제주도중앙교회",
-    "regionRaw": "제주",
-    "region": "제주",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육전도사"
-    ],
-    "postedAt": "2026-12-17",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-08T07:19:23.802Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "0k7b717",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3GlVZiG7oC",
     "title": "초등부 및 청년부 교역자",
@@ -8809,33 +10663,6 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0cctp93",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6fqd8onnHC",
-    "title": "하나님을 사랑하고 영아부나 유초등부를 섬길 교역자를 모십니다…",
-    "church": "성산교회",
-    "regionRaw": "전국 외",
-    "region": null,
-    "positions": [
-      "부목사"
-    ],
-    "departments": [
-      "유초등부",
-      "유아유치부"
-    ],
-    "tagsRaw": [
-      "부목사",
-      "유초등부",
-      "유아유치부"
-    ],
-    "postedAt": "2026-12-17",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -10695,32 +12522,6 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1d2e0ks",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Y82Fj7mYf",
-    "title": "새로운 시즌을 맞이한 신창교회(서울 도봉구)에서 전임교역자를 …",
-    "church": "신창교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "부목사",
-      "전도사",
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "부목사",
-      "전임전도사",
-      "교육전도사"
-    ],
-    "postedAt": "2026-12-16",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-10-12T00:46:42.708Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -12953,54 +14754,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "1jgdeyg",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4YrfT8RmF7",
-    "title": "부목사님 1분을 정중히 모십니다",
-    "church": "의정부 신광교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [
-      "부목사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육목사",
-      "부목사"
-    ],
-    "postedAt": "2026-12-15",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-11T11:13:30.346Z",
-    "listingCount": 2,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1i78zxe",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7MuAmAHI7b",
-    "title": "신광교회에서 유초등부 (준전임 또는 파트) 전도사님을 간절히 …",
-    "church": "새로운빛 신광교회(양천구)",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [
-      "유초등부"
-    ],
-    "tagsRaw": [
-      "교육전도사",
-      "유초등부"
-    ],
-    "postedAt": "2026-12-15",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-11T11:13:30.346Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "1i75vd5",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=51KOkPvam7",
     "title": "[계룡] 육·해·공군 본부교회 찬양사역자 청빙 공고",
@@ -13045,33 +14798,6 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1e59s7k",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4jnQQ7dOIC",
-    "title": "서울 시온의빛교회에서 교육 교역자를 청빙합니다.",
-    "church": "시온의빛교회",
-    "regionRaw": "서울",
-    "region": "서울",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [
-      "아동부",
-      "유초등부"
-    ],
-    "tagsRaw": [
-      "교육전도사",
-      "아동부",
-      "유초등부"
-    ],
-    "postedAt": "2026-12-15",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -13296,7 +15022,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -13524,7 +15250,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-22T00:16:47.480Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -13540,28 +15266,6 @@
     "departments": [],
     "tagsRaw": [
       "부목사"
-    ],
-    "postedAt": "2026-12-15",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-15T15:49:16.783Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "0cw2t80",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4M6khVJScE",
-    "title": "서울 광진구 동서울성현교회에서 파트 사역자를 청빙합니다",
-    "church": "동서울성현교회",
-    "regionRaw": "서울 외",
-    "region": null,
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "교육전도사"
     ],
     "postedAt": "2026-12-15",
     "deadline": null,
@@ -14439,7 +16143,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -18758,7 +20462,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-11T11:14:14.201Z",
-    "listingCount": 1,
+    "listingCount": 2,
     "closedAt": null
   },
   {
@@ -18780,7 +20484,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-11T11:14:14.201Z",
-    "listingCount": 1,
+    "listingCount": 2,
     "closedAt": null
   },
   {
@@ -20876,7 +22580,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-10T10:03:38.735Z",
-    "listingCount": 2,
+    "listingCount": 1,
     "closedAt": null
   },
   {
@@ -20898,7 +22602,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-10T10:03:38.735Z",
-    "listingCount": 2,
+    "listingCount": 1,
     "closedAt": null
   },
   {
@@ -21413,30 +23117,6 @@
       "부목사",
       "교육전도사",
       "유아유치부"
-    ],
-    "postedAt": "2026-12-10",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-10T10:02:46.133Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "01eyx68",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4KpUzLMlzS",
-    "title": "유초등부, 중등부 파트 사역자를 모십니다.",
-    "church": "새힘교회",
-    "regionRaw": "인천",
-    "region": "인천",
-    "positions": [],
-    "departments": [
-      "중고등부",
-      "유초등부"
-    ],
-    "tagsRaw": [
-      "중고등부",
-      "유초등부"
     ],
     "postedAt": "2026-12-10",
     "deadline": null,
@@ -31976,28 +33656,6 @@
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
     "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1o9sgit",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Dk7u6uX8L",
-    "title": "테스트삭제예정",
-    "church": "테스트 삭제 예정",
-    "regionRaw": "전국",
-    "region": null,
-    "positions": [],
-    "departments": [
-      "유아유치부"
-    ],
-    "tagsRaw": [
-      "유아유치부"
-    ],
-    "postedAt": "2026-12-04",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-12-04T10:51:33.123Z",
-    "listingCount": 2,
-    "closedAt": "2026-12-10T10:03:08.265Z"
   },
   {
     "source": "godpeople",
@@ -51174,7 +52832,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-22T01:44:09.998Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -76354,28 +78012,6 @@
   },
   {
     "source": "godpeople",
-    "externalId": "0kmx1xe",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=72jkgqcxAJ",
-    "title": "2027년도 여의도순복음교회 신규교역자 모집 안내",
-    "church": "여의도순복음교회",
-    "regionRaw": "전국",
-    "region": null,
-    "positions": [
-      "전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "전임전도사"
-    ],
-    "postedAt": "2026-11-13",
-    "deadline": "2027-01-03",
-    "deadlineText": "2027-01-03",
-    "collectedAt": "2026-11-05T01:52:54.705Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
     "externalId": "0fibp7k",
     "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4oprooxUI9",
     "title": "인천 선목교회에서 교육파트 사역자를 청빙합니다.",
@@ -89369,7 +91005,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -107460,7 +109096,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -109333,7 +110969,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-24T07:39:53.256Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -109685,7 +111321,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -115137,30 +116773,6 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-10-27T00:57:44.162Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1x16pyd",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=35eYxnKqrh",
-    "title": "대한예수교장로회 백석 인천제일교회 후임 교역자 부목사 강도사…",
-    "church": "인천제일교회",
-    "regionRaw": "인천",
-    "region": "인천",
-    "positions": [
-      "부목사"
-    ],
-    "departments": [
-      "다음세대"
-    ],
-    "tagsRaw": [
-      "부목사 강도사 전도사 교구 다음세대 풀타임"
-    ],
-    "postedAt": "2026-10-27",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -155292,7 +156904,7 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-20T09:15:15.303Z",
-    "listingCount": 4,
+    "listingCount": 3,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
     "closedAt": null
   },
@@ -156764,34 +158376,6 @@
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
     "closedAt": null
-  },
-  {
-    "source": "godpeople",
-    "externalId": "1h91m0x",
-    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4cZvoXc9Ko",
-    "title": "사역자를 모십니다",
-    "church": "평강교회",
-    "regionRaw": "경기",
-    "region": "경기",
-    "positions": [
-      "교육전도사"
-    ],
-    "departments": [
-      "청년부",
-      "유초등부"
-    ],
-    "tagsRaw": [
-      "교육전도사",
-      "청년부",
-      "유초등부"
-    ],
-    "postedAt": "2026-10-02",
-    "deadline": null,
-    "deadlineText": "채용시까지",
-    "collectedAt": "2026-09-20T09:15:18.156Z",
-    "listingCount": 1,
-    "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": "2026-11-22T01:44:30.255Z"
   },
   {
     "source": "godpeople",
@@ -162856,7 +164440,7 @@
     "deadline": null,
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-20T09:15:15.303Z",
-    "listingCount": 2,
+    "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
     "closedAt": null
   },
@@ -166743,7 +168327,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-24T07:39:53.256Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "godpeople",
@@ -166817,7 +168401,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-23T01:50:30.822Z"
   },
   {
     "source": "baekseok",
@@ -210334,59 +211918,41 @@
   },
   {
     "source": "hapdong",
-    "externalId": "16641",
-    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16641",
-    "title": "★ 부평중앙교회에서 함께 할 동역자를 모십니다! ★( 유치/유초등부)",
-    "church": "부평중앙교회",
+    "externalId": "16650",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16650",
+    "title": "오산양문교회에서 유치부 파트 사역자 분을 모십니다",
+    "church": "오산양문교회",
     "regionRaw": null,
     "region": null,
     "positions": [],
     "departments": [
-      "유초등부"
+      "유치부"
     ],
     "tagsRaw": [],
     "postedAt": null,
     "deadline": null,
     "deadlineText": null,
-    "collectedAt": "2026-12-22T02:57:03.844Z",
+    "collectedAt": "2026-12-23T01:50:44.993Z",
     "listingCount": 1,
     "closedAt": null
   },
   {
     "source": "hapdong",
-    "externalId": "16640",
-    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16640",
-    "title": "온수교회(합신, 서서울노회)에서 함께 섬길 교역자를 청빙합니다(전임2)",
-    "church": "온수교회",
+    "externalId": "16649",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16649",
+    "title": "수원성심교회에서 1부 예배 찬양대 반주를 섬겨주실 반주자를 모십니다.",
+    "church": "수원성심교회",
     "regionRaw": null,
     "region": null,
-    "positions": [],
-    "departments": [],
-    "tagsRaw": [],
-    "postedAt": null,
-    "deadline": null,
-    "deadlineText": null,
-    "collectedAt": "2026-12-22T02:57:03.844Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "hapdong",
-    "externalId": "16639",
-    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16639",
-    "title": "대전 전민새생명교회 전임심방여자전도사 초빙",
-    "church": "전민새생명교회",
-    "regionRaw": "대전",
-    "region": null,
     "positions": [
-      "전도사"
+      "찬양사역자"
     ],
     "departments": [],
     "tagsRaw": [],
     "postedAt": null,
     "deadline": null,
     "deadlineText": null,
-    "collectedAt": "2026-12-22T02:57:03.844Z",
+    "collectedAt": "2026-12-23T01:50:44.993Z",
     "listingCount": 1,
     "closedAt": null
   },
