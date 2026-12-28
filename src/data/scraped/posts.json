@@ -1,6 +1,750 @@
 [
   {
     "source": "puts",
+    "externalId": "163114",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163114&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "동행하는교회 아동부 파트목회자님(목사,전도사)을 모십니다.",
+    "church": "동행하는교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [
+      "아동부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163113",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163113&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "안동서부교회 교역자 청빙합니다.",
+    "church": "안동서부교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163112",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163112&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "남성교회에서 부목사(전임전도사)님 1분을 모십니다.",
+    "church": "남성교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163111",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163111&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "남성교회에서 교육목사(교육전도사)님 1분을 모십니다.",
+    "church": "남성교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163110",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163110&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "부산 희망교회에서 부목사님 또는 전임전도사님을 모십니다.",
+    "church": "희망교회",
+    "regionRaw": "부산",
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163109",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163109&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "(서울서초동) 방초교회 부목사 청빙(초빙)합니다.",
+    "church": "방초교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163107",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163107&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "의성제일교회 교구/부서 부목사/전도사(준전임도가능) 청빙",
+    "church": "의성제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163106",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163106&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "세광교회(일산)에서 청소년부 사역자를 청빙합니다.",
+    "church": "세광교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [
+      "청소년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163105",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163105&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "호평교회에서 청년부 사역자를 모십니다(준전임 or 파트)",
+    "church": "호평교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28456",
+    "url": "https://kehc.org/home/recruit/read_post/28456",
+    "title": "은혜의숲교회에서 다음세대를 함께 세워갈 전도사님을 모십니다.",
+    "church": "은혜의숲교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [
+      "다음세대"
+    ],
+    "tagsRaw": [
+      "전도사"
+    ],
+    "postedAt": "2026-12-28",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:11.340Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163104",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163104&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "2부예배 소프라노 솔리스트를 모십니다.",
+    "church": "강서제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163103",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163103&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "2부예배 소프라노 솔리스트를 모십니다.",
+    "church": null,
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163102",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163102&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "무주 설천교회 피아노 반주자 청빙",
+    "church": "설천교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163101",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163101&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "1516교회 차세대교역자(소년부)를 청빙합니다.",
+    "church": "1516교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163100",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163100&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "온누리교회_대전캠퍼스에서 차세대 파트교역자를 모십니다.",
+    "church": "온누리교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163099",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163099&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "[민잡] 신학교·교단별 청빙 공고 2,000여 건 모음",
+    "church": "신학교",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163098",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163098&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "영동교회 에서 1부 예배 오르간 반주자 모집합니다",
+    "church": "영동교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163097",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163097&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "울산삼산교회 전임교역자 1명, 교육전도사 1명(교육목사가능) 정중히 모십니다.",
+    "church": "울산삼산교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163096",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163096&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "광석교회에서 다음세대(유년부) 교역자를 정중히 모십니다",
+    "church": "광석교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [
+      "다음세대"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163095",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163095&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "안양교회에서 관리집사님을 모십니다.",
+    "church": "안양교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "행정간사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163094",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163094&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "망원제일교회 준전임전도사, 교육목사 혹은 교육전도사 청빙",
+    "church": "망원제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163093",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163093&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "공릉제일교회 전임전도사청빙",
+    "church": "공릉제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163092",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163092&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "[인천신광교회 청소년부, 청년부 교역자 청빙]",
+    "church": "인천신광교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [
+      "청소년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163091",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163091&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "담양읍교회에서 부목사님(전임전도사)를 모십니다",
+    "church": "담양읍교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163090",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163090&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "광명교회에서 교육전도사(또는 교육 목사님)을 모십니다.(7호선 철산역 부근)",
+    "church": "광명교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163089",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163089&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "위대한교회에서 청소년부 파트,준전임 사역자를 청빙합니다.",
+    "church": "위대한교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [
+      "청소년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163088",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163088&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "예수로교회(서울 양천구) 교역자(교육목사, 교육전도사)를 청빙합니다.",
+    "church": "예수로교회",
+    "regionRaw": "양천구",
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163087",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163087&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "영, 유치부, 어린이부 교육전도사님 모십니다.(2명)",
+    "church": "서대전중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유치부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163086",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163086&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "영, 유치부, 어린이부 교육전도사님 모십니다.(2명)",
+    "church": "서대전중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유치부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163085",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163085&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "대전대흥교회 아동부 교육전도사님 또는 교육목사님을 청빙합니다.",
+    "church": "대전대흥교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "아동부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163084",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163084&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "남수원영락교회에서 함께하실 부목사님, 전임전도사님(혹은 준전임전도사님)을 청빙합니다.",
+    "church": "남수원영락교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163083",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163083&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "온누리교회(강동) 꿈이자라는땅 (전학년부) 사역 파트교역자 청빙",
+    "church": "온누리교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163082",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163082&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "삼각교회에서 할렐루야 찬양대 솔리스트를 초빙합니다. (재공고)",
+    "church": "삼각교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "찬양사역자"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163080",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163080&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "문화교회에서 미래세대부 유아유치부 교육전도사님(교육목사님)을 정중히 청빙합니다.",
+    "church": "문화교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "유아유치부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163079",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163079&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "신림교회에서(관악, 서울대 도보 10분거리) 함께 동역할 영아부 전도사님을 정중히 모십니다.",
+    "church": "신림교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [
+      "영아부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163078",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163078&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "광주광림교회에서 부목사님 한 분과 전임전도사님 한 분을 정중히 청빙합니다(목사 안수예정자 지원 가능)",
+    "church": "광주광림교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163077",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163077&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "왕십리중앙교회에서 전임전도사(청년부 및 교육총괄)를 초빙합니다. (전임 1명)",
+    "church": "왕십리중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:01.016Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
     "externalId": "163076",
     "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163076&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
     "title": "동천교회(서울 장안동) 초등부, 중등부 교육전도사(전도사, 목사)을 정중히 모십니다(사례비 변경)",
@@ -161,6 +905,62 @@
   },
   {
     "source": "kosin",
+    "externalId": "34925",
+    "url": "https://www.kts.ac.kr/home/pinvit/34925",
+    "title": "부산중부노회 반송교회(부산중부노회)에서 전임교역자를 청빙합니다.",
+    "church": "반송교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:07.728Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kosin",
+    "externalId": "34924",
+    "url": "https://www.kts.ac.kr/home/pinvit/34924",
+    "title": "부산중부노회 양산교회(고신, 부산중부노회)에서 신실한 전임 여전도사님을 모십니다.",
+    "church": "양산교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:07.728Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kosin",
+    "externalId": "34922",
+    "url": "https://www.kts.ac.kr/home/pinvit/34922",
+    "title": "대구동부노회 대구 서문로교회(대구 동부노회)에서 함께 동역할 교역자 한 분을 모십니다.",
+    "church": "서문로교회",
+    "regionRaw": "대구",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:07.728Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kosin",
     "externalId": "34921",
     "url": "https://www.kts.ac.kr/home/pinvit/34921",
     "title": "전남동부노회 광양영주교회(전남동부노회)에서 함께 사역할 강도사님 또는 목사님을 청빙합니다.",
@@ -176,6 +976,82 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-27T01:05:07.137Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28455",
+    "url": "https://kehc.org/home/recruit/read_post/28455",
+    "title": "하나님 사랑 이웃 사랑을 실천하는 대광성결교회에서 를 담당하실 교육전...",
+    "church": "대광성결교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "목사"
+    ],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:11.340Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16663",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16663",
+    "title": "[민잡] 신학교·교단별 청빙 공고 2,000여 건 모음",
+    "church": "신학교",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:04.263Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16662",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16662",
+    "title": "온수교회(합신, 서서울노회)에서 함께 섬길 교역자를 청빙합니다(전임or준전임)",
+    "church": "온수교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:04.263Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16661",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16661",
+    "title": "중계충성교회에서 전임 교역자를 모십니다.",
+    "church": "중계충성교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-27",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:04.263Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -204,7 +1080,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -226,7 +1102,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -250,7 +1126,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:48.498Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -275,7 +1151,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -300,7 +1176,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -325,7 +1201,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-21T00:48:02.945Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -349,7 +1225,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -376,7 +1252,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -401,7 +1277,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -428,7 +1304,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -452,7 +1328,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-20T00:12:20.326Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -477,7 +1353,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -504,7 +1380,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-19T02:52:21.483Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -531,7 +1407,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -558,7 +1434,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-21T00:48:02.945Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -585,7 +1461,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -610,7 +1486,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-27T01:04:27.108Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -634,7 +1510,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -656,7 +1532,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -683,7 +1559,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -1333,7 +2209,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1358,7 +2234,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-05T03:11:29.260Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1380,7 +2256,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-27T01:04:27.108Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1406,7 +2282,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-27T01:04:27.108Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1431,7 +2307,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-25T01:57:26.149Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1453,7 +2329,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1477,7 +2353,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1502,7 +2378,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1527,7 +2403,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1552,7 +2428,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1576,7 +2452,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1601,7 +2477,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1623,7 +2499,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1649,7 +2525,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1677,7 +2553,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1704,7 +2580,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-22T01:44:09.998Z",
     "listingCount": 18,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1730,7 +2606,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-09T06:14:41.556Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1752,7 +2628,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-27T01:04:27.108Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1798,7 +2674,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1824,7 +2700,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1852,7 +2728,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1874,7 +2750,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1896,7 +2772,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1923,7 +2799,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1943,7 +2819,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-27T01:04:27.108Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1967,7 +2843,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -1995,7 +2871,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2019,7 +2895,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2041,7 +2917,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2067,7 +2943,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 26,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2094,7 +2970,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-22T11:35:12.697Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2116,7 +2992,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2141,7 +3017,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-26T01:52:51.242Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2167,7 +3043,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-27T01:04:27.108Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2189,7 +3065,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-30T00:48:19.678Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2211,7 +3087,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2233,7 +3109,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2255,7 +3131,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-27T01:04:27.108Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2277,7 +3153,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2304,7 +3180,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-03T21:14:23.265Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2329,7 +3205,7 @@
     "deadlineText": "2026-12-30",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2353,7 +3229,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -2659,7 +3535,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-26T01:52:51.242Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2683,7 +3559,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2708,7 +3584,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2734,7 +3610,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2756,7 +3632,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2782,7 +3658,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2809,7 +3685,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2859,7 +3735,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 25,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -2883,7 +3759,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-26T01:52:51.242Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -2971,7 +3847,7 @@
     "source": "puts",
     "externalId": "163026",
     "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163026&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
-    "title": "신성커뮤니티교회 부목사 청빙",
+    "title": "신성커뮤니티교회 부목사 청빙(기존지원자 유효)",
     "church": "신성커뮤니티교회",
     "regionRaw": null,
     "region": null,
@@ -3708,7 +4584,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3732,7 +4608,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3755,7 +4631,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3779,7 +4655,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-25T01:57:26.149Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3806,7 +4682,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3828,7 +4704,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-21T02:53:26.803Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3850,7 +4726,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3904,7 +4780,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3927,7 +4803,7 @@
     "collectedAt": "2026-09-20T09:15:19.543Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:19.543Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3950,7 +4826,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3972,7 +4848,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-12T11:34:23.602Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -3999,7 +4875,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-25T01:57:26.149Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -4019,7 +4895,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-25T01:57:26.149Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -4046,7 +4922,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -4071,7 +4947,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -4094,7 +4970,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 3,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -4144,7 +5020,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-25T01:57:26.149Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -5368,7 +6244,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5395,7 +6271,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5439,7 +6315,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-07T02:56:09.513Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5466,7 +6342,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5519,7 +6395,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-12T00:46:42.708Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5546,7 +6422,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5572,7 +6448,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5597,7 +6473,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5619,7 +6495,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5643,7 +6519,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5670,7 +6546,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5692,7 +6568,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5716,7 +6592,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5743,7 +6619,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5765,7 +6641,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5790,7 +6666,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5815,7 +6691,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5840,7 +6716,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5867,7 +6743,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5891,7 +6767,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5935,7 +6811,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -5959,7 +6835,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-24T02:00:32.187Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -7617,7 +8493,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 8,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7641,7 +8517,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7667,7 +8543,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7694,7 +8570,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7719,7 +8595,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7742,7 +8618,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7766,7 +8642,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7816,7 +8692,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7839,7 +8715,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7867,7 +8743,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7894,7 +8770,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7921,7 +8797,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7948,7 +8824,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7970,7 +8846,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -7990,7 +8866,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8012,7 +8888,7 @@
     "deadlineText": "2027-01-03",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8034,7 +8910,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-21T00:48:02.945Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8056,7 +8932,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8081,7 +8957,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8103,7 +8979,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8130,7 +9006,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8157,7 +9033,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8183,7 +9059,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-23T01:50:10.414Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8205,7 +9081,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8229,7 +9105,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -8253,7 +9129,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -9099,7 +9975,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9124,7 +10000,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9148,7 +10024,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9170,7 +10046,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-21T00:48:02.945Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9192,7 +10068,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9217,7 +10093,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9244,7 +10120,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9271,7 +10147,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9296,7 +10172,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9323,7 +10199,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-07T02:56:09.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -9349,7 +10225,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-22T02:56:22.951Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -10049,7 +10925,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -10071,7 +10947,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -10098,7 +10974,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-14T09:44:29.560Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -10149,7 +11025,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -10172,7 +11048,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -10224,7 +11100,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -10970,7 +11846,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -10993,7 +11869,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -11020,7 +11896,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-24T07:39:53.256Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -11120,7 +11996,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-20T00:12:20.326Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -11146,7 +12022,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-20T00:12:20.326Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -12292,7 +13168,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12314,7 +13190,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12341,7 +13217,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12369,7 +13245,7 @@
     "collectedAt": "2026-09-20T09:15:19.543Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:19.543Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12395,7 +13271,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12417,7 +13293,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12464,7 +13340,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12486,7 +13362,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12511,7 +13387,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12560,7 +13436,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-11T00:33:19.965Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12585,7 +13461,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12636,7 +13512,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12663,7 +13539,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12690,7 +13566,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-19T00:56:47.880Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12717,7 +13593,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12742,7 +13618,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -12768,7 +13644,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-06T02:50:48.613Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -14430,7 +15306,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14452,7 +15328,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14476,7 +15352,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14503,7 +15379,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14530,7 +15406,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-20T02:42:24.145Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14558,7 +15434,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14580,7 +15456,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14688,7 +15564,7 @@
     "collectedAt": "2026-09-20T09:15:20.855Z",
     "listingCount": 2,
     "lastSeenAt": "2026-09-20T09:15:20.855Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14735,7 +15611,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14759,7 +15635,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14781,7 +15657,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -14829,7 +15705,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-18T01:03:36.644Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16271,7 +17147,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-16T09:41:32.328Z",
-    "listingCount": 1,
+    "listingCount": 2,
     "closedAt": null
   },
   {
@@ -16590,7 +17466,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-03T21:14:23.265Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16640,7 +17516,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16666,7 +17542,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-14T09:44:29.560Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16691,7 +17567,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16714,7 +17590,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16736,7 +17612,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16761,7 +17637,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16788,7 +17664,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16813,7 +17689,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16837,7 +17713,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16864,7 +17740,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16938,7 +17814,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -16963,7 +17839,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 10,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -17012,7 +17888,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -17034,7 +17910,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-17T01:57:53.649Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -17060,7 +17936,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -18427,7 +19303,7 @@
     "source": "kehc",
     "externalId": "28401",
     "url": "https://kehc.org/home/recruit/read_post/28401",
-    "title": "담임목사청빙",
+    "title": "담임목사청빙ㅡ완료",
     "church": null,
     "regionRaw": null,
     "region": null,
@@ -18443,7 +19319,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-15T15:50:18.228Z",
-    "listingCount": 2,
+    "listingCount": 1,
     "closedAt": null
   },
   {
@@ -18689,7 +19565,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18715,7 +19591,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18737,7 +19613,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18786,7 +19662,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-16T09:39:52.094Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18813,7 +19689,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18839,7 +19715,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18866,7 +19742,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18891,7 +19767,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18911,7 +19787,7 @@
     "deadlineText": "2026-12-31",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18962,7 +19838,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -18989,7 +19865,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19035,7 +19911,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19060,7 +19936,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19085,7 +19961,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19137,7 +20013,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19214,7 +20090,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19259,7 +20135,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19281,7 +20157,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19308,7 +20184,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -19333,7 +20209,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 12,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -20133,7 +21009,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-14T09:44:29.560Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20210,7 +21086,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-09T06:14:41.556Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20237,7 +21113,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20264,7 +21140,7 @@
     "deadlineText": "2026-12-31",
     "collectedAt": "2026-12-14T09:44:29.560Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20318,7 +21194,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20343,7 +21219,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20367,7 +21243,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-14T09:44:29.560Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20391,7 +21267,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-14T09:44:29.560Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20418,7 +21294,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -20467,7 +21343,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-15T15:49:16.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -21467,7 +22343,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -21515,7 +22391,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-14T09:44:29.560Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -21540,7 +22416,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -21562,7 +22438,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -21610,7 +22486,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -22690,7 +23566,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-13T09:19:59.315Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -22741,7 +23617,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-12T11:34:23.602Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -22768,7 +23644,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-12T11:34:23.602Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -22868,7 +23744,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-12T11:34:23.602Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -24501,7 +25377,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24567,7 +25443,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-12T00:46:42.708Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24594,7 +25470,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24647,7 +25523,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24673,7 +25549,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24698,7 +25574,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 9,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24722,7 +25598,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24746,7 +25622,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24794,7 +25670,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24816,7 +25692,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24838,7 +25714,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-13T02:12:00.087Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24860,7 +25736,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-02T01:07:11.144Z",
     "listingCount": 8,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24913,7 +25789,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24940,7 +25816,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24967,7 +25843,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -24994,7 +25870,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -25016,7 +25892,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -25041,7 +25917,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-12T11:34:23.602Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -25066,7 +25942,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-11T11:13:30.346Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -26516,7 +27392,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26540,7 +27416,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26562,7 +27438,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-03T21:14:23.265Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26711,7 +27587,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26736,7 +27612,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26789,7 +27665,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-22T01:44:09.998Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26816,7 +27692,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26838,7 +27714,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26865,7 +27741,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26888,7 +27764,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -26915,7 +27791,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -28219,7 +29095,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28246,7 +29122,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28268,7 +29144,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28295,7 +29171,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28317,7 +29193,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28386,7 +29262,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28457,7 +29333,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28484,7 +29360,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-09T06:14:41.556Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28509,7 +29385,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28536,7 +29412,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-10T10:02:46.133Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28561,7 +29437,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28610,7 +29486,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28684,7 +29560,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28706,7 +29582,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -28733,7 +29609,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31366,7 +32242,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-09T06:14:41.556Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31393,7 +32269,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31442,7 +32318,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31467,7 +32343,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-11T00:33:19.965Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31493,7 +32369,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31519,7 +32395,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-03T21:14:23.265Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31544,7 +32420,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-09T06:14:41.556Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31592,7 +32468,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T00:46:43.434Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31665,7 +32541,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-07T02:56:09.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31692,7 +32568,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31718,7 +32594,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31797,7 +32673,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31819,7 +32695,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -31844,7 +32720,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -32812,7 +33688,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -32865,7 +33741,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -32892,7 +33768,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-08T07:19:23.802Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -32915,7 +33791,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -32935,7 +33811,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -34292,7 +35168,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-07T02:56:09.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -34319,7 +35195,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-07T02:56:09.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -34367,7 +35243,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -34392,7 +35268,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-06T02:50:48.613Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -34415,7 +35291,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -34442,7 +35318,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-30T00:48:19.678Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -34469,7 +35345,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -34494,7 +35370,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-07T02:56:09.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -35402,7 +36278,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-06T02:50:48.613Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35424,7 +36300,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35450,7 +36326,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 6,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35472,7 +36348,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-07T02:56:09.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35499,7 +36375,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35525,7 +36401,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-06T02:50:48.613Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35549,7 +36425,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-06T02:50:48.613Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35593,7 +36469,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T07:57:06.137Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35617,7 +36493,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -35644,7 +36520,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-06T02:50:48.613Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -37350,7 +38226,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37376,7 +38252,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-18T23:45:29.851Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37403,7 +38279,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37429,7 +38305,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-19T02:52:21.483Z",
     "listingCount": 6,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37506,7 +38382,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-18T23:45:29.851Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37528,7 +38404,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37555,7 +38431,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37628,7 +38504,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37682,7 +38558,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37728,7 +38604,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-04T10:51:33.123Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -37753,7 +38629,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -39583,7 +40459,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-03T21:14:23.265Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -39608,7 +40484,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -39662,7 +40538,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-03T21:14:23.265Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -39687,7 +40563,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -39713,7 +40589,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-03T21:14:23.265Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -39736,7 +40612,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-02T01:05:18.029Z",
     "listingCount": 8,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -41872,7 +42748,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -41899,7 +42775,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -41920,7 +42796,7 @@
     "collectedAt": "2026-09-20T09:15:19.543Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:19.543Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -41947,7 +42823,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -41973,7 +42849,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-27T00:57:11.720Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -41995,7 +42871,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -42022,7 +42898,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -42068,7 +42944,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -42120,7 +42996,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -42197,7 +43073,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -45399,7 +46275,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45425,7 +46301,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45449,7 +46325,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45501,7 +46377,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45528,7 +46404,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45555,7 +46431,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45604,7 +46480,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45631,7 +46507,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 6,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -45705,7 +46581,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -47002,7 +47878,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -47052,7 +47928,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -47072,7 +47948,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -48158,7 +49034,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-10T01:20:38.088Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -48185,7 +49061,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -48205,7 +49081,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -48232,7 +49108,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -49471,7 +50347,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-20T02:42:24.145Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -49497,7 +50373,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -49551,7 +50427,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -49574,7 +50450,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -49598,7 +50474,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -51475,7 +52351,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51497,7 +52373,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51570,7 +52446,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51596,7 +52472,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:08.611Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51623,7 +52499,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T00:46:43.434Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51650,7 +52526,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-11T01:31:19.540Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51677,7 +52553,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51727,7 +52603,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:10.839Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -51753,7 +52629,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -53754,7 +54630,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53777,7 +54653,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53799,7 +54675,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53826,7 +54702,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53850,7 +54726,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53874,7 +54750,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53924,7 +54800,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53975,7 +54851,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -53999,7 +54875,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -56031,7 +56907,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56058,7 +56934,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56080,7 +56956,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56106,7 +56982,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56131,7 +57007,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56157,7 +57033,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56181,7 +57057,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56208,7 +57084,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:46.941Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56235,7 +57111,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56258,7 +57134,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56278,7 +57154,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56300,7 +57176,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56325,7 +57201,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56347,7 +57223,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56372,7 +57248,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -56494,7 +57370,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -59076,7 +59952,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59103,7 +59979,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59176,7 +60052,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59201,7 +60077,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59227,7 +60103,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59276,7 +60152,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59301,7 +60177,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59372,7 +60248,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-02T01:07:11.144Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59399,7 +60275,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59450,7 +60326,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59477,7 +60353,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59680,7 +60556,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -59704,7 +60580,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-12-02T17:05:13.275Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -60906,7 +61782,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -60955,7 +61831,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -61034,7 +61910,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 6,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -61061,7 +61937,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -61088,7 +61964,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-24T05:37:51.465Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -62495,7 +63371,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -62547,7 +63423,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -62569,7 +63445,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -62619,7 +63495,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -63854,7 +64730,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -63880,7 +64756,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-22T01:44:09.998Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -63907,7 +64783,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -63932,7 +64808,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -63981,7 +64857,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-18T23:45:29.851Z",
     "listingCount": 14,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -64058,7 +64934,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-08T00:57:58.815Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -64125,7 +65001,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -64151,7 +65027,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-23T02:02:33.249Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66081,7 +66957,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-20T02:42:24.145Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66108,7 +66984,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-02T01:07:11.144Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66161,7 +67037,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-21T02:53:26.803Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66265,7 +67141,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-21T02:53:26.803Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66313,7 +67189,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 5,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66340,7 +67216,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-21T02:53:26.803Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66390,7 +67266,7 @@
     "collectedAt": "2026-09-20T09:15:19.543Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:19.543Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66465,7 +67341,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-21T02:53:26.803Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -66492,7 +67368,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -68173,7 +69049,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -68195,7 +69071,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-20T02:42:24.145Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -68295,7 +69171,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-20T02:42:24.145Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -68368,7 +69244,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -68472,7 +69348,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 8,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -68497,7 +69373,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-20T02:42:24.145Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -70417,7 +71293,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 5,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70442,7 +71318,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70517,7 +71393,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70563,7 +71439,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70587,7 +71463,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-19T02:52:21.483Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70640,7 +71516,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-19T02:52:21.483Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70666,7 +71542,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-19T02:52:21.483Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70688,7 +71564,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70762,7 +71638,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -70811,7 +71687,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74404,7 +75280,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74429,7 +75305,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74453,7 +75329,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74502,7 +75378,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74549,7 +75425,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74598,7 +75474,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 9,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74622,7 +75498,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74644,7 +75520,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74670,7 +75546,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-13T02:12:00.087Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74695,7 +75571,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-02T01:07:11.144Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74878,7 +75754,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74927,7 +75803,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74951,7 +75827,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -74976,7 +75852,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -75001,7 +75877,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-18T03:11:17.915Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -76356,7 +77232,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -76452,7 +77328,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -76479,7 +77355,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -76553,7 +77429,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-15T01:22:44.425Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -76579,7 +77455,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-17T04:13:32.107Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -78084,7 +78960,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -78158,7 +79034,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-22T00:16:47.480Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -78182,7 +79058,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -78209,7 +79085,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -79176,7 +80052,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -79198,7 +80074,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -79398,7 +80274,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -81363,7 +82239,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-13T02:12:00.087Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -81496,7 +82372,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -81548,7 +82424,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-14T01:53:25.683Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -81675,7 +82551,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-16T01:28:01.105Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -81702,7 +82578,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-22T00:16:47.480Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -83957,7 +84833,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-02T01:05:18.029Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -84078,7 +84954,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -84155,7 +85031,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -84235,7 +85111,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-29T01:19:15.628Z",
     "listingCount": 8,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -84289,7 +85165,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-13T02:12:00.087Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -86566,7 +87442,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86612,7 +87488,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86637,7 +87513,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86664,7 +87540,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 16,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86745,7 +87621,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86772,7 +87648,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86848,7 +87724,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86902,7 +87778,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86927,7 +87803,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -86977,7 +87853,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-12T02:34:52.832Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -87027,7 +87903,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90194,7 +91070,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-11T01:31:19.540Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90219,7 +91095,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90316,7 +91192,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-11T01:31:19.540Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90365,7 +91241,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-11T01:31:19.540Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90390,7 +91266,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-11T01:31:19.540Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90417,7 +91293,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-11T01:31:19.540Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90440,7 +91316,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 5,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90466,7 +91342,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90517,7 +91393,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90561,7 +91437,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-11T01:31:19.540Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90588,7 +91464,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -90614,7 +91490,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-10T03:52:01.488Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -91710,7 +92586,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -91779,7 +92655,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -91849,7 +92725,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -91921,7 +92797,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -93293,7 +94169,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -93347,7 +94223,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -94515,7 +95391,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -94568,7 +95444,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 5,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -94615,7 +95491,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-08T00:57:58.815Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -94690,7 +95566,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-09T01:16:22.513Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -94716,7 +95592,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -96465,7 +97341,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -96507,7 +97383,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -96606,7 +97482,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -96750,7 +97626,7 @@
     "deadlineText": "2026-12-31",
     "collectedAt": "2026-11-07T01:20:27.926Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -96772,7 +97648,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -98872,7 +99748,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -98894,7 +99770,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -98921,7 +99797,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -98970,7 +99846,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -98997,7 +99873,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99023,7 +99899,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99050,7 +99926,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99098,7 +99974,7 @@
     "collectedAt": "2026-09-20T09:15:19.543Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:19.543Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99125,7 +100001,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99149,7 +100025,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99171,7 +100047,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99193,7 +100069,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-06T01:52:09.240Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -99218,7 +100094,7 @@
     "collectedAt": "2026-09-20T09:15:19.543Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:19.543Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -101354,7 +102230,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101403,7 +102279,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101428,7 +102304,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-04T00:09:23.079Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101479,7 +102355,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101504,7 +102380,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101531,7 +102407,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101609,7 +102485,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-11T00:33:19.965Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101631,7 +102507,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101707,7 +102583,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101732,7 +102608,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -101759,7 +102635,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-05T01:52:54.705Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -105746,7 +106622,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -105816,7 +106692,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -105843,7 +106719,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -105867,7 +106743,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -105889,7 +106765,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -105937,7 +106813,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -105991,7 +106867,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106042,7 +106918,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106069,7 +106945,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106148,7 +107024,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106173,7 +107049,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106297,7 +107173,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106324,7 +107200,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106351,7 +107227,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106445,7 +107321,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -106471,7 +107347,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-04T01:45:04.188Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -107603,7 +108479,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -107655,7 +108531,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -107677,7 +108553,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -107775,7 +108651,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -107802,7 +108678,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -107828,7 +108704,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-03T03:07:27.037Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -109167,7 +110043,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-02T01:05:18.029Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -109242,7 +110118,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-02T01:05:18.029Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -110277,7 +111153,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-10T01:20:38.088Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -110304,7 +111180,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -110356,7 +111232,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-01T00:31:20.326Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -110379,7 +111255,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -110452,7 +111328,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-17T23:32:26.877Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -110506,7 +111382,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-11-01T00:31:20.326Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -112484,7 +113360,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -112559,7 +113435,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -112586,7 +113462,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -112610,7 +113486,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-31T01:08:36.305Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -112659,7 +113535,7 @@
     "collectedAt": "2026-09-20T09:15:19.543Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:19.543Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -112686,7 +113562,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114561,7 +115437,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114604,7 +115480,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114735,7 +115611,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114757,7 +115633,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114779,7 +115655,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114833,7 +115709,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114860,7 +115736,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114887,7 +115763,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -114957,7 +115833,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-30T01:23:11.319Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -117356,7 +118232,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -117402,7 +118278,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -117479,7 +118355,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -117502,7 +118378,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -117603,7 +118479,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-29T01:19:22.853Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -117654,7 +118530,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -117679,7 +118555,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -120438,7 +121314,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -120486,7 +121362,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -120540,7 +121416,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -120657,7 +121533,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-28T00:47:39.405Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -121840,7 +122716,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-27T00:57:11.720Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -121865,7 +122741,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-27T00:57:11.720Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -122843,7 +123719,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -122912,7 +123788,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -122966,7 +123842,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -124155,7 +125031,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-25T23:38:39.255Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -125496,7 +126372,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -125548,7 +126424,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -125575,7 +126451,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -125624,7 +126500,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-22T00:16:47.480Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -125648,7 +126524,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -125752,7 +126628,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -125804,7 +126680,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-24T00:05:52.868Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -127542,7 +128418,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -127592,7 +128468,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -127669,7 +128545,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -127765,7 +128641,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -130097,7 +130973,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -130146,7 +131022,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-22T00:16:47.480Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -130194,7 +131070,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-23T00:13:31.764Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -130219,7 +131095,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -130246,7 +131122,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -130272,7 +131148,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 3,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -130424,7 +131300,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-22T00:16:47.480Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133168,7 +134044,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133192,7 +134068,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133342,7 +134218,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133364,7 +134240,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133391,7 +134267,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133417,7 +134293,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133470,7 +134346,7 @@
     "collectedAt": "2026-09-20T09:15:18.156Z",
     "listingCount": 3,
     "lastSeenAt": "2026-09-20T09:15:18.156Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133497,7 +134373,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-21T00:12:10.783Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -133575,7 +134451,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -134628,7 +135504,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T07:57:06.137Z",
     "listingCount": 5,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -134753,7 +135629,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -134799,7 +135675,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 2,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -134850,7 +135726,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -136212,7 +137088,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-18T23:45:29.851Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -136289,7 +137165,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-18T23:45:29.851Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -136341,7 +137217,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T00:46:43.434Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -136367,7 +137243,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -136389,7 +137265,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -137482,7 +138358,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-17T23:32:26.877Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -137509,7 +138385,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-17T23:32:26.877Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -137535,7 +138411,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -137693,7 +138569,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-17T23:32:26.877Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -137746,7 +138622,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-17T23:32:26.877Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -139207,7 +140083,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-20T00:45:40.466Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -139259,7 +140135,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 4,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -139330,7 +140206,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -139355,7 +140231,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -139505,7 +140381,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-16T23:59:52.740Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -139579,7 +140455,7 @@
     "collectedAt": "2026-09-20T09:15:20.855Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:20.855Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -140845,7 +141721,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -140922,7 +141798,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T23:56:51.776Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -141021,7 +141897,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-02T01:07:11.144Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -142717,7 +143593,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -142744,7 +143620,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -142766,7 +143642,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -142817,7 +143693,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T00:46:43.434Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -145647,7 +146523,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -145672,7 +146548,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -145943,7 +146819,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -145970,7 +146846,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-15T00:09:37.953Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -147298,7 +148174,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -147325,7 +148201,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -147347,7 +148223,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -147443,7 +148319,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -147516,7 +148392,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -147541,7 +148417,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -150022,7 +150898,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-11T00:33:19.965Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -150120,7 +150996,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:44.952Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -150222,7 +151098,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-11T00:33:19.965Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -150789,7 +151665,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-10T01:20:38.088Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -150842,7 +151718,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-13T02:44:46.941Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -150896,7 +151772,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-10T01:20:38.088Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152288,7 +153164,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152312,7 +153188,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152334,7 +153210,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152356,7 +153232,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152381,7 +153257,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-06T01:57:29.757Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152427,7 +153303,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152454,7 +153330,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -152530,7 +153406,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-09T01:30:50.642Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -154624,7 +155500,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -154649,7 +155525,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -154700,7 +155576,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -154829,7 +155705,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -154924,7 +155800,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -155001,7 +155877,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-08T01:22:31.308Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -157896,7 +158772,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-05T00:15:37.365Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -158019,7 +158895,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -158043,7 +158919,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-06T01:57:29.757Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -158118,7 +158994,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-07T01:03:26.864Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -158880,7 +159756,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-06T01:57:29.757Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -159671,7 +160547,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-05T00:15:37.365Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -159823,7 +160699,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-05T00:15:37.365Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -160465,7 +161341,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T07:57:06.137Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -160518,7 +161394,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 3,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -160544,7 +161420,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T07:57:06.137Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -161987,7 +162863,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -162114,7 +162990,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-03T00:46:43.434Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -162189,7 +163065,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -163779,7 +164655,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-02T01:07:11.144Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -163852,7 +164728,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-02T01:07:11.144Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -163902,7 +164778,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 2,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -165166,7 +166042,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -165217,7 +166093,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -165291,7 +166167,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -165313,7 +166189,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 2,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -165340,7 +166216,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -165367,7 +166243,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-10-01T00:52:44.507Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -167803,7 +168679,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-30T00:48:19.678Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -167857,7 +168733,7 @@
     "collectedAt": "2026-09-20T09:15:16.709Z",
     "listingCount": 3,
     "lastSeenAt": "2026-09-20T09:15:16.709Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -167881,7 +168757,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-30T00:48:19.678Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -167903,7 +168779,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-30T00:48:19.678Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -168054,7 +168930,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "puts",
@@ -168763,7 +169639,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-29T01:19:15.628Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -168814,7 +169690,7 @@
     "collectedAt": "2026-09-20T09:15:15.303Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:15.303Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -168836,7 +169712,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-29T01:19:15.628Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -168961,7 +169837,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-29T01:19:15.628Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "godpeople",
@@ -168988,7 +169864,7 @@
     "deadlineText": "채용시까지",
     "collectedAt": "2026-09-29T01:19:15.628Z",
     "listingCount": 1,
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "baekseok",
@@ -214256,7 +215132,7 @@
     "collectedAt": "2026-09-20T09:15:20.855Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:15:20.855Z",
-    "closedAt": null
+    "closedAt": "2026-12-28T01:45:48.648Z"
   },
   {
     "source": "aats",
@@ -215080,6 +215956,24 @@
     "collectedAt": "2026-09-20T09:14:05.201Z",
     "listingCount": 1,
     "lastSeenAt": "2026-09-20T09:14:05.201Z",
+    "closedAt": null
+  },
+  {
+    "source": "hapdong",
+    "externalId": "16664",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16664",
+    "title": "[부산] 꿈이있는교회에서 함께 동역할 파트타임 사역자를 모십니다",
+    "church": "꿈이있는교회",
+    "regionRaw": "부산",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": null,
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-28T01:46:04.263Z",
+    "listingCount": 1,
     "closedAt": null
   },
   {
