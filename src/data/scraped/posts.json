@@ -1,6 +1,245 @@
 [
   {
     "source": "puts",
+    "externalId": "163247",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163247&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "상도중앙교회 청소년1부 준전임 교역자를 모십니다^^",
+    "church": "상도중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-02",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163246",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163246&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "서울 휘경교회에서 청소년부 사역자를 청빙합니다.",
+    "church": "휘경교회",
+    "regionRaw": "서울",
+    "region": null,
+    "positions": [],
+    "departments": [
+      "청소년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2027-01-02",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163245",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163245&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "부산 덕천교회에서 함께 사역하실 “부목사님”을 모십니다.",
+    "church": "덕천교회",
+    "regionRaw": "부산",
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-02",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28474",
+    "url": "https://kehc.org/home/recruit/read_post/28474",
+    "title": "경기남 안성교회에서 부목사님 또는 전도사님 모십니다.",
+    "church": "안성교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "목사"
+    ],
+    "postedAt": "2027-01-02",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:35.262Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28473",
+    "url": "https://kehc.org/home/recruit/read_post/28473",
+    "title": "◆춘천중앙교회에서 함께 사역하실 교육전도사님을 모십니다◆",
+    "church": "춘천중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사",
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "전도사"
+    ],
+    "postedAt": "2027-01-02",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:35.262Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163244",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163244&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "대림동하나교회 중고등부 교육전도사님 or 준전임전도사님을 모십니다.",
+    "church": "대림동하나교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사"
+    ],
+    "departments": [
+      "중고등부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163243",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163243&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "(잠실) 승복교회에서 전임·준전임·교육 교역자를 모십니다.",
+    "church": "대한예수교장로회 승복교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163242",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163242&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "세은교회(용인시 수지구 죽전)에서 전임사역자를 청빙합니다.",
+    "church": "세은교회",
+    "regionRaw": "용인시 수지구",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163241",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163241&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "공릉제일교회 전임전도사청빙",
+    "church": "공릉제일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "전도사"
+    ],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163240",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163240&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "[수정] 성빈교회에서 사역자(전임 또는 준전임)를 모십니다",
+    "church": "성빈교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163239",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163239&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "[호주 높은뜻브리즈번교회] 파트타임 청빙 공고 / 기존 지원자 유효",
+    "church": "높은뜻브리즈번교회",
+    "regionRaw": "호주",
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
+    "externalId": "163238",
+    "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163238&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
+    "title": "나눔N누림교회 청빙의 글 - 청년부 및 행정담당 준전임 사역자를 모십니다.",
+    "church": "나눔N누림교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "행정간사"
+    ],
+    "departments": [
+      "청년부"
+    ],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:25.872Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "puts",
     "externalId": "163237",
     "url": "https://www.puts.ac.kr/www/board/view.general.asp?seq=163237&design=lounge&m1=4&m2=4&m3=1&bd_name=jangshin_jboard04",
     "title": "동교동교회 청소년부 준전임 사역자를 청빙합니다.",
@@ -58,6 +297,24 @@
     "closedAt": null
   },
   {
+    "source": "nambu",
+    "externalId": "4373",
+    "url": "http://www.nambukmc.com/main/sub.html?Mode=view&boardID=www85&num=4373",
+    "title": "[연무지방] 연무중앙교회에서 함께 동역할 사역자님을 모십니다",
+    "church": "연무중앙교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:43.120Z",
+    "listingCount": 2,
+    "closedAt": null
+  },
+  {
     "source": "minitries",
     "externalId": "177512895",
     "url": "https://minitries.co.kr/index/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177512895&t=board",
@@ -74,6 +331,53 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2027-01-01T02:16:57.685Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28472",
+    "url": "https://kehc.org/home/recruit/read_post/28472",
+    "title": "천안교회에서 교육전도사님(청년부, 초등부)을 모십니다.",
+    "church": "천안교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "교육전도사",
+      "전도사"
+    ],
+    "departments": [
+      "초등부"
+    ],
+    "tagsRaw": [
+      "전도사"
+    ],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:35.262Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "kehc",
+    "externalId": "28471",
+    "url": "https://kehc.org/home/recruit/read_post/28471",
+    "title": "대전교회에서 전임목사(전도사)를 모십니다.",
+    "church": "대전교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [
+      "부목사"
+    ],
+    "departments": [],
+    "tagsRaw": [
+      "목사"
+    ],
+    "postedAt": "2027-01-01",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2027-01-02T02:18:35.262Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -1426,24 +1730,6 @@
     "closedAt": null
   },
   {
-    "source": "minitries",
-    "externalId": "177459499",
-    "url": "https://minitries.co.kr/index/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177459499&t=board",
-    "title": "난곡신일교회에서 준전임 or 파트 교역자님을 청빙합니다.",
-    "church": "난곡신일교회",
-    "regionRaw": null,
-    "region": null,
-    "positions": [],
-    "departments": [],
-    "tagsRaw": [],
-    "postedAt": "2026-12-30",
-    "deadline": null,
-    "deadlineText": null,
-    "collectedAt": "2026-12-30T02:19:00.784Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
     "source": "kosin",
     "externalId": "34968",
     "url": "https://www.kts.ac.kr/home/pinvit/34968",
@@ -2696,6 +2982,24 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-29T04:04:09.102Z",
+    "listingCount": 1,
+    "closedAt": null
+  },
+  {
+    "source": "minitries",
+    "externalId": "177459499",
+    "url": "https://minitries.co.kr/index/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177459499&t=board",
+    "title": "난곡신일교회에서 준전임 or 파트 교역자님을 청빙합니다.",
+    "church": "난곡신일교회",
+    "regionRaw": null,
+    "region": null,
+    "positions": [],
+    "departments": [],
+    "tagsRaw": [],
+    "postedAt": "2026-12-29",
+    "deadline": null,
+    "deadlineText": null,
+    "collectedAt": "2026-12-30T02:19:00.784Z",
     "listingCount": 1,
     "closedAt": null
   },
@@ -16628,7 +16932,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-19T00:57:36.186Z",
-    "listingCount": 1,
+    "listingCount": 2,
     "closedAt": null
   },
   {
@@ -18714,7 +19018,7 @@
     "deadline": null,
     "deadlineText": null,
     "collectedAt": "2026-12-18T01:04:28.425Z",
-    "listingCount": 2,
+    "listingCount": 1,
     "closedAt": null
   },
   {
@@ -219255,46 +219559,20 @@
     "closedAt": null
   },
   {
-    "source": "kehc",
-    "externalId": "27163",
-    "url": "https://kehc.org/home/recruit/read_post/27163",
-    "title": "할렐루야~은행동교회(경기지방)에서 부목사 또는 전담전도사로 사역하실 분을 청빙...",
-    "church": "은행동교회",
-    "regionRaw": null,
+    "source": "hapdong",
+    "externalId": "16674",
+    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16674",
+    "title": "인천 학익장로교회에서 파트사역자를 모십니다.",
+    "church": "학익장로교회",
+    "regionRaw": "인천",
     "region": null,
-    "positions": [
-      "부목사"
-    ],
+    "positions": [],
     "departments": [],
-    "tagsRaw": [
-      "목사"
-    ],
-    "postedAt": "2026-01-01",
+    "tagsRaw": [],
+    "postedAt": null,
     "deadline": null,
     "deadlineText": null,
-    "collectedAt": "2026-09-26T23:04:43.862Z",
-    "listingCount": 1,
-    "closedAt": null
-  },
-  {
-    "source": "kehc",
-    "externalId": "27162",
-    "url": "https://kehc.org/home/recruit/read_post/27162",
-    "title": "건강한 교회를 함께 세워갈 전도사님을 찾습니다.",
-    "church": "건강한 교회",
-    "regionRaw": null,
-    "region": null,
-    "positions": [
-      "전도사"
-    ],
-    "departments": [],
-    "tagsRaw": [
-      "전도사"
-    ],
-    "postedAt": "2026-01-01",
-    "deadline": null,
-    "deadlineText": null,
-    "collectedAt": "2026-09-26T23:04:43.862Z",
+    "collectedAt": "2027-01-02T02:18:28.911Z",
     "listingCount": 1,
     "closedAt": null
   },
